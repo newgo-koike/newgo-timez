@@ -698,7 +698,12 @@
         if (!e.isIntersecting) return;
         links.forEach(function (a) { a.classList.remove('on'); });
         var a = map[e.target.id];
-        if (a) { a.classList.add('on'); a.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+        if (a) {
+          a.classList.add('on');
+          /* scrollIntoView はビューアーの枠の外まで巻き戻してスクロール不能になるため、ナビの横位置だけ動かす */
+          var nl = a.parentNode;
+          nl.scrollLeft += a.getBoundingClientRect().left - nl.getBoundingClientRect().left - (nl.clientWidth - a.offsetWidth) / 2;
+        }
       });
     }, { rootMargin: '-30% 0px -60% 0px' });
     secs.forEach(function (el) { io.observe(el); });
