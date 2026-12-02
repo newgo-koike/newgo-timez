@@ -1,0 +1,185 @@
+{
+ "companies": [
+  {
+   "name": "パパゲーノ",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-02",
+     "why_now": "音声文字起こしの話者分離機能を提供開始",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000048.000098762.html",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "福祉×IT",
+   "what": "障害福祉現場向けDXアプリ「AI支援さん」を提供",
+   "talk": "パパゲーノが福祉向けAIアプリに話者分離機能を追加",
+   "tags": [
+    "スタートアップ",
+    "中小",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-02"
+  },
+  {
+   "name": "株式会社Entaar",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-02",
+     "why_now": "シリーズAで約14億円を調達、ディストリビューション構想を発表",
+     "numbers": "調達額:約14億円（シリーズA）",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000034.000143654.html",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "テック流通",
+   "what": "テクノロジー流通プラットフォームを展開",
+   "talk": "EntaarがシリーズAで約14億円を調達",
+   "tags": [
+    "スタートアップ",
+    "急成長",
+    "資金調達"
+   ],
+   "last_seen": "2026-12-02"
+  },
+  {
+   "name": "株式会社Ｂｅｙｏｎｔ",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-11",
+     "why_now": "2026-12-11にグロース市場で上場予定",
+     "numbers": "上場日:2026-12-11、コード:674A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://beyont.jp/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "AI導入支援",
+   "what": "AIエージェント等の実装・定着・育成支援",
+   "talk": "Beyontが12/11にグロース上場予定",
+   "tags": [
+    "IPO",
+    "スタートアップ"
+   ],
+   "last_seen": "2026-12-02"
+  },
+  {
+   "name": "株式会社GROWTH VERSE",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定",
+     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://growth-verse.ai/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "AIマーケ",
+   "what": "マーケティングAIエージェント『AIMSTAR』等の提供",
+   "talk": "GROWTH VERSEが12/18グロース上場予定",
+   "tags": [
+    "IPO",
+    "スタートアップ"
+   ],
+   "last_seen": "2026-12-02"
+  },
+  {
+   "name": "株式会社WHI Holdings",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-15",
+     "why_now": "2026-12-15にプライム市場で上場予定",
+     "numbers": "上場日:2026-12-15、コード:679A、市場:プライム",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.whi-holdings.co.jp/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "HRテック",
+   "what": "HRテックを通じて人材の価値向上を目指す事業",
+   "talk": "WHI Holdingsが12/15プライム上場予定",
+   "tags": [
+    "IPO",
+    "中小"
+   ],
+   "last_seen": "2026-12-02"
+  },
+  {
+   "name": "株式会社Ｂｅｒｒｙ",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定、医療分野で急成長と紹介",
+     "numbers": "上場日:2026-12-18、コード:681A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.berryinc.co.jp",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "医療機器",
+   "what": "3Dプリントで頭蓋矯正ヘルメットを製造販売、診断アプリも展開",
+   "talk": "Berryが医療機器で12/18グロース上場予定",
+   "tags": [
+    "IPO",
+    "急成長"
+   ],
+   "last_seen": "2026-12-02"
+  },
+  {
+   "name": "八十二長野銀行",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-02",
+     "why_now": "地域連携で長野県版『スーパーアプリ』の開発を表明",
+     "numbers": "",
+     "source": "信濃毎日 経済",
+     "source_url": "https://www.shinmai.co.jp/news/article/gf01dc755606gaeo67bp1mqg",
+     "seen": "2026-12-02"
+    }
+   ],
+   "region": "長野県",
+   "industry": "銀行",
+   "what": "信越放送、信濃毎日新聞社と新会社を設立し県版スーパーアプリ開発を目指す",
+   "talk": "八十二が地元メディアと『スーパーアプリ』開発へ",
+   "tags": [
+    "地域",
+    "提携"
+   ],
+   "last_seen": "2026-12-02"
+  },
+  {
+   "name": "ブッキングリゾート",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-02",
+     "why_now": "1日5組限定の『INU邸 SKY TERRACE SUWA』を掲載開始",
+     "numbers": "1日5組限定",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000819.000052784.html",
+     "seen": "2026-12-02"
+    }
+   ],
+   "region": "長野県諏訪市",
+   "industry": "宿泊",
+   "what": "諏訪の景色を望む愛犬同伴型プライベートヴィラを掲載",
+   "talk": "諏訪に1日5組限定の犬同伴ヴィラが登場",
+   "tags": [
+    "中小",
+    "地域"
+   ],
+   "last_seen": "2026-12-02"
+  }
+ ],
+ "updated": "2026-12-02"
+}

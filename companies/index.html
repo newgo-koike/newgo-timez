@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>企業ウォッチ | NewGo Timez</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #141414; --sub: #5c574f; --paper: #f4efe4; --card: #fbf8f1; --line: #d9d0bf;
+  --red: #b3261e; --red-soft: #f3dcd8; --black: #141414; --on-black: #f4efe4;
+  --serif: "Shippori Mincho B1", "Hiragino Mincho ProN", serif;
+  --sans: "Zen Kaku Gothic New", "Hiragino Sans", sans-serif;
+  --fs-body: 16px; --fs-small: 13px; --fs-name: 20px; --radius: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #ece7dc; --sub: #a8a195; --paper: #131313; --card: #1c1c1c; --line: #34312c;
+          --red-soft: #3a1f1c; --black: #000; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: var(--fs-body)/1.75 var(--serif); }
+a { color: var(--red); }
+.top { background: var(--black); color: var(--on-black); font: 500 var(--fs-small)/1 var(--sans);
+       padding: 10px 16px; display: flex; justify-content: space-between; letter-spacing: .08em; }
+.top a { color: var(--on-black); text-decoration: none; }
+main { max-width: 760px; margin: 0 auto; padding: 0 16px 64px; }
+header { text-align: center; padding: 28px 0 16px; border-bottom: 4px double var(--ink); }
+header h1 { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: .12em; }
+header p { margin: 6px 0 0; font: var(--fs-small)/1.6 var(--sans); color: var(--sub); }
+.controls { position: sticky; top: 0; z-index: 5; background: var(--paper); padding: 12px 0 10px;
+            border-bottom: 1px solid var(--line); }
+.search { width: 100%; padding: 10px 12px; font: 16px var(--sans); border: 1px solid var(--line);
+          border-radius: var(--radius); background: var(--card); color: var(--ink); }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding-top: 8px; scrollbar-width: none; }
+.chip { flex: none; font: 500 var(--fs-small)/1 var(--sans); padding: 8px 12px; border-radius: 999px;
+        border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.count { font: var(--fs-small) var(--sans); color: var(--sub); margin: 10px 0 0; }
+section h2 { font-size: 15px; font-family: var(--sans); letter-spacing: .2em; border-bottom: 2px solid var(--ink);
+             padding-bottom: 4px; margin: 28px 0 12px; }
+.ipo { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.ipo-row { background: var(--card); display: grid; grid-template-columns: 5.2em 1fr auto; gap: 10px; padding: 10px 12px; align-items: center; }
+.ipo-date { font: 700 var(--fs-small) var(--sans); }
+.ipo-date.soon { color: var(--red); }
+.ipo-name { font-weight: 700; }
+.ipo-meta { font: var(--fs-small) var(--sans); color: var(--sub); }
+.ipo-links a { font: var(--fs-small) var(--sans); margin-left: 8px; white-space: nowrap; }
+.ipo-toggle { margin-top: 8px; font: var(--fs-small) var(--sans); background: none; border: 0; color: var(--red); cursor: pointer; padding: 0; }
+.cards { display: grid; gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; position: relative; }
+.card.new { border-left: 4px solid var(--red); }
+.card-head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.card-name { font-size: var(--fs-name); font-weight: 800; margin: 0; line-height: 1.4; }
+.card-meta { font: var(--fs-small)/1.5 var(--sans); color: var(--sub); margin-top: 2px; }
+.star { flex: none; font: 500 var(--fs-small)/1 var(--sans); border: 1px solid var(--line); background: none;
+        color: var(--sub); border-radius: 999px; padding: 6px 10px; cursor: pointer; }
+.star[aria-pressed="true"] { border-color: var(--red); color: var(--red); background: var(--red-soft); }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0; }
+.tag { font: 500 11px/1 var(--sans); padding: 4px 7px; border: 1px solid var(--ink); border-radius: 3px; }
+.tag.hot { background: var(--red); border-color: var(--red); color: #fff; }
+.what { margin: 6px 0; }
+.why { margin: 6px 0; }
+.why b, .what b { font: 700 var(--fs-small) var(--sans); color: var(--sub); margin-right: 6px; }
+.numbers { font: 500 var(--fs-small) var(--sans); background: var(--paper); padding: 6px 8px; border-radius: 4px; margin: 6px 0; }
+.talk { margin: 10px 0 4px; padding: 10px 12px; background: var(--red-soft); border-radius: 4px; font-size: 15px; }
+.talk::before { content: "話のきっかけ"; display: block; font: 700 11px var(--sans); color: var(--red); letter-spacing: .1em; }
+.src { font: var(--fs-small) var(--sans); margin-top: 6px; }
+details { margin-top: 8px; font: var(--fs-small)/1.6 var(--sans); }
+details li { margin: 4px 0; }
+.empty { text-align: center; color: var(--sub); font-family: var(--sans); padding: 32px 0; }
+@media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<div class="top"><a href="../">NEWGO TIMEZ</a><span id="updated">COMPANY WATCH</span></div>
+<main>
+  <header>
+    <h1>企業ウォッチ</h1>
+    <p>話題の中堅・中小企業、地域で盛り上がる会社、IPO を毎朝少しずつ。名前で引ける企業図鑑</p>
+    <p id="note"></p>
+  </header>
+
+  <div class="controls">
+    <input id="q" class="search" type="search" placeholder="社名・業種・地域で探す（例: 松本、介護、グロース）" autocomplete="off">
+    <div class="chips" id="chips"></div>
+    <p class="count" id="count"></p>
+  </div>
+
+  <section id="ipo-sec">
+    <h2>IPO ― これから上場</h2>
+    <div class="ipo" id="ipo-up"></div>
+    <h2>IPO ― 最近上場</h2>
+    <div class="ipo" id="ipo-recent"></div>
+    <button class="ipo-toggle" id="ipo-more" type="button" hidden>すべて表示</button>
+  </section>
+
+  <section>
+    <h2 id="list-title">企業図鑑</h2>
+    <div class="cards" id="cards"></div>
+  </section>
+</main>
+
+<script>
+(() => {
+  const FILTERS = [
+    ["all", "すべて"], ["today", "今日の新着"], ["star", "気になる"], ["nagano", "長野"], ["local", "地域"],
+    ["ipo", "IPO"], ["money", "資金調達"], ["deal", "M&A・提携"], ["startup", "スタートアップ"]
+  ];
+  const STAR_KEY = "company-watch-stars";
+  const stars = new Set(JSON.parse(localStorage.getItem(STAR_KEY) || "[]"));
+  let db = { companies: [] }, today = { names: [] }, ipo = { upcoming: [], recent: [] };
+  let filter = new URLSearchParams(location.search).get("f") || "all";
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const md = (iso) => { const [, m, d] = (iso || "").split("-"); return m ? `${+m}/${+d}` : ""; };
+  const bust = "?v=" + Date.now();
+
+  function match(c) {
+    const t = c.tags || [];
+    const region = c.region || "";
+    switch (filter) {
+      case "today": return c.last_seen === db.updated;
+      case "star": return stars.has(c.name);
+      case "nagano": return t.includes("長野") || region.includes("長野");
+      case "local": return t.includes("地域") || t.includes("長野");
+      case "ipo": return t.includes("IPO");
+      case "money": return t.includes("資金調達");
+      case "deal": return t.includes("M&A") || t.includes("提携");
+      case "startup": return t.includes("スタートアップ");
+      default: return true;
+    }
+  }
+
+  function textHit(c, q) {
+    if (!q) return true;
+    const hay = [c.name, c.region, c.industry, c.what, (c.tags || []).join(" "),
+                 ...(c.history || []).map((h) => h.why_now)].join(" ").toLowerCase();
+    return q.toLowerCase().split(/\s+/).every((w) => hay.includes(w));
+  }
+
+  function card(c) {
+    const isNew = c.last_seen === db.updated;
+    const h = (c.history || [])[0] || {};
+    const hot = new Set(["IPO", "長野", "資金調達"]);
+    const tags = (c.tags || []).map((t) => `<span class="tag${hot.has(t) ? " hot" : ""}">${esc(t)}</span>`).join("");
+    const older = (c.history || []).slice(1);
+    return `<article class="card${isNew ? " new" : ""}">
+      <div class="card-head">
+        <div><h3 class="card-name">${esc(c.name)}</h3>
+          <div class="card-meta">${[c.industry, c.region].filter(Boolean).map(esc).join(" ／ ")}${isNew ? " ／ 今日の新着" : ` ／ ${md(c.last_seen)} 掲載`}</div></div>
+        <button class="star" type="button" data-name="${esc(c.name)}" aria-pressed="${stars.has(c.name)}">${stars.has(c.name) ? "気になる済" : "気になる"}</button>
+      </div>
+      <div class="tags">${tags}</div>
+      ${c.what ? `<p class="what"><b>何の会社</b>${esc(c.what)}</p>` : ""}
+      ${h.why_now ? `<p class="why"><b>${md(h.news_date) || "最近"}</b>${esc(h.why_now)}</p>` : ""}
+      ${h.numbers ? `<div class="numbers">${esc(h.numbers)}</div>` : ""}
+      ${c.talk ? `<div class="talk">${esc(c.talk)}</div>` : ""}
+      ${h.source_url ? `<div class="src">出典: <a href="${esc(h.source_url)}" target="_blank" rel="noopener">${esc(h.source || "記事")}</a></div>` : ""}
+      ${older.length ? `<details><summary>過去の話題 ${older.length} 件</summary><ul>${older.map((o) =>
+        `<li>${md(o.news_date)} ${esc(o.why_now)} ${o.source_url ? `<a href="${esc(o.source_url)}" target="_blank" rel="noopener">${esc(o.source || "出典")}</a>` : ""}</li>`).join("")}</ul></details>` : ""}
+    </article>`;
+  }
+
+  function ipoRow(c, upcoming) {
+    const days = Math.round((new Date(c.listing_date) - new Date(db.updated || ipo.date)) / 864e5);
+    const soon = upcoming && days <= 7;
+    return `<div class="ipo-row">
+      <div class="ipo-date${soon ? " soon" : ""}">${md(c.listing_date)}${upcoming && days >= 0 ? `<br>${days === 0 ? "今日" : `あと${days}日`}` : ""}</div>
+      <div><div class="ipo-name">${esc(c.name)}</div><div class="ipo-meta">${esc(c.market)} ／ ${esc(c.code)}</div></div>
+      <div class="ipo-links">${c.homepage ? `<a href="${esc(c.homepage)}" target="_blank" rel="noopener">HP</a>` : ""}${c.outline_pdf ? `<a href="${esc(c.outline_pdf)}" target="_blank" rel="noopener">概要</a>` : ""}</div>
+    </div>`;
+  }
+
+  let ipoAll = false;
+  function renderIpo() {
+    const up = ipo.upcoming || [], rc = ipo.recent || [];
+    const lim = ipoAll ? 999 : 5;
+    $("ipo-up").innerHTML = up.slice(0, lim).map((c) => ipoRow(c, true)).join("") || `<div class="ipo-row"><div></div><div class="ipo-meta">予定なし</div></div>`;
+    $("ipo-recent").innerHTML = rc.slice(0, lim).map((c) => ipoRow(c, false)).join("") || `<div class="ipo-row"><div></div><div class="ipo-meta">なし</div></div>`;
+    $("ipo-more").hidden = ipoAll || (up.length <= 5 && rc.length <= 5);
+  }
+
+  function render() {
+    const q = $("q").value.trim();
+    const list = db.companies.filter((c) => match(c) && textHit(c, q));
+    $("cards").innerHTML = list.map(card).join("") || `<p class="empty">該当する会社はまだありません</p>`;
+    $("count").textContent = `${list.length} 社 ／ 図鑑の合計 ${db.companies.length} 社`;
+    $("chips").querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.f === filter));
+    $("ipo-sec").hidden = !(filter === "all" || filter === "ipo") || !!q;
+  }
+
+  $("chips").innerHTML = FILTERS.map(([f, l]) => `<button class="chip" type="button" data-f="${f}">${l}</button>`).join("");
+  $("chips").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    filter = b.dataset.f;
+    history.replaceState(null, "", filter === "all" ? location.pathname : `?f=${filter}`);
+    render();
+  });
+  $("q").addEventListener("input", render);
+  $("ipo-more").addEventListener("click", () => { ipoAll = true; renderIpo(); });
+  $("cards").addEventListener("click", (e) => {
+    const b = e.target.closest(".star"); if (!b) return;
+    const n = b.dataset.name;
+    stars.has(n) ? stars.delete(n) : stars.add(n);
+    localStorage.setItem(STAR_KEY, JSON.stringify([...stars]));
+    render();
+  });
+
+  const get = (f) => fetch(f + bust).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  Promise.all([get("companies.json"), get("today.json"), get("ipo.json")]).then(([c, t, i]) => {
+    if (c) db = c;
+    if (t) today = t;
+    if (i) ipo = i;
+    if (!db.updated && ipo.date) db.updated = ipo.date;
+    $("updated").textContent = db.updated ? `${md(db.updated)} 更新` : "COMPANY WATCH";
+    if (today.note && today.date === db.updated) $("note").textContent = "今日の傾向: " + today.note;
+    renderIpo();
+    render();
+  });
+})();
+</script>
+</body>
+</html>
