@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>近くの事業所 | NewGo Timez</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../watch.css">
+</head>
+<body>
+<script src="../tabs.js" data-active="jigyosho"></script>
+<main>
+  <header class="page">
+    <h1>近くの事業所</h1>
+    <p>松本・塩尻・安曇野・山形村・朝日村の障害福祉事業所。開所のニュースは毎朝、公式データは半年ごとに更新</p>
+    <p id="period"></p>
+  </header>
+
+  <section>
+    <h2>ニュースで見つけた開所・閉所 <small>毎朝の地域ニュースと企業の発表から</small></h2>
+    <div class="rows" id="news"></div>
+  </section>
+
+  <section>
+    <h2 id="added-title">この半年で増えた事業所</h2>
+    <div class="cards two" id="added"></div>
+    <details id="closed-wrap"><summary id="closed-title">なくなった事業所</summary><div class="rows" id="closed" style="margin-top:8px"></div></details>
+  </section>
+
+  <section>
+    <h2>サービス別の数 <small>数字を押すとその一覧に絞れます</small></h2>
+    <div style="overflow-x:auto"><table class="matrix" id="matrix"></table></div>
+  </section>
+
+  <section>
+    <h2>全事業所</h2>
+    <div class="controls">
+      <input id="q" class="search" type="search" placeholder="事業所名・法人名・住所で探す" autocomplete="off">
+      <div class="chips" id="svc"></div>
+      <div class="chips" id="city"></div>
+      <p class="count" id="count"></p>
+    </div>
+    <div class="rows" id="list" style="margin-top:12px"></div>
+  </section>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const md = (iso) => { const [, m, d] = (iso || "").split("-"); return m ? `${+m}/${+d}` : ""; };
+  const per = (p) => p ? `${p.slice(0, 4)}年${+p.slice(4)}月末` : "";
+  let db = { items: [], added: [], closed: [], news: [] };
+  let svc = "すべて", city = "すべて";
+
+  function links(r) {
+    const a = (h, l, c = "") => `<a class="${c}" href="${esc(h)}" target="_blank" rel="noopener">${l}</a>`;
+    const q = encodeURIComponent(r.name + " " + r.city);
+    return [
+      r.url && a(r.url, "サイト", "primary"),
+      r.lat && a(`https://www.google.com/maps/search/?api=1&query=${r.lat},${r.lng}`, "地図"),
+      r.tel && `<a href="tel:${esc(r.tel)}">${esc(r.tel)}</a>`,
+      a(`https://www.google.com/search?q=${q}`, "Google で調べる"),
+    ].filter(Boolean).join("");
+  }
+  const card = (r) => `<article class="card hot">
+      <div class="badges"><span class="badge red">${esc(r.service)}</span><span class="badge">${esc(r.city)}</span>${r.capacity ? `<span class="badge">定員 ${esc(r.capacity)}</span>` : ""}</div>
+      <h3>${esc(r.name)}</h3>
+      <div class="meta">${esc(r.corp)}<br>${esc(r.city)}${esc(r.address)}</div>
+      <div class="links">${links(r)}</div></article>`;
+  const row = (r) => `<div class="row"><div class="meta">${esc(r.service)} ／ ${esc(r.city)}${r.capacity ? ` ／ 定員 ${esc(r.capacity)}` : ""}</div>
+      <div class="t">${esc(r.name)}</div><div class="meta">${esc(r.corp)} ／ ${esc(r.address)}</div>
+      <div class="links">${links(r)}</div></div>`;
+
+  function renderList() {
+    const q = $("q").value.trim().toLowerCase();
+    const list = db.items.filter((r) => (svc === "すべて" || r.service === svc) && (city === "すべて" || r.city === city)
+      && (!q || [r.name, r.corp, r.address, r.city].join(" ").toLowerCase().includes(q)));
+    $("list").innerHTML = list.map(row).join("") || `<p class="empty">該当なし</p>`;
+    $("count").textContent = `${list.length} 件 ／ 全 ${db.items.length} 件`;
+    document.querySelectorAll("#svc .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === svc));
+    document.querySelectorAll("#city .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === city));
+  }
+
+  function chips(id, values, get, set) {
+    $(id).innerHTML = ["すべて", ...values].map((v) => `<button class="chip" type="button" data-v="${esc(v)}">${esc(v)}</button>`).join("");
+    $(id).addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (b) { set(b.dataset.v); renderList(); } });
+  }
+
+  fetch("jigyosho.json?v=" + Date.now()).then((r) => r.json()).then((d) => {
+    db = d;
+    $("period").textContent = d.period ? `公式データ: ${per(d.period)}時点（前回 ${per(d.prev_period)}）／ ${md(d.updated)} 確認` : "";
+    $("news").innerHTML = (d.news || []).map((n) => `<div class="row"><div class="meta">${md(n.date) || md(n.seen)} ／ ${esc(n.source)}</div>
+      <div class="t">${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>` : esc(n.title)}</div></div>`).join("")
+      || `<p class="empty">まだありません。県内の開所・閉所の記事が出たらここに貯まります</p>`;
+    $("added-title").textContent = `この半年で増えた事業所（${per(d.prev_period)} → ${per(d.period)}）${d.added.length} 件`;
+    $("added").innerHTML = d.added.map(card).join("") || `<p class="empty">なし</p>`;
+    $("closed-title").textContent = `なくなった事業所 ${d.closed.length} 件（指定の廃止・休止・移転の可能性）`;
+    $("closed").innerHTML = d.closed.map(row).join("") || `<p class="empty">なし</p>`;
+
+    const services = [...new Set(d.items.map((r) => r.service))];
+    const cities = [...new Set(d.items.map((r) => r.city))];
+    const n = (s, c) => d.items.filter((r) => r.service === s && r.city === c).length;
+    $("matrix").innerHTML = `<tr><th>サービス</th>${cities.map((c) => `<th>${esc(c.replace("東筑摩郡", ""))}</th>`).join("")}<th>計</th></tr>`
+      + services.map((s) => `<tr><td>${esc(s)}</td>${cities.map((c) => { const k = n(s, c);
+          return `<td class="${k ? "click" : ""}" data-s="${esc(s)}" data-c="${esc(c)}">${k || ""}</td>`; }).join("")}
+          <td>${d.items.filter((r) => r.service === s).length}</td></tr>`).join("");
+    $("matrix").addEventListener("click", (e) => { const td = e.target.closest("td.click"); if (!td) return;
+      svc = td.dataset.s; city = td.dataset.c; renderList(); $("q").scrollIntoView({ behavior: "smooth" }); });
+    chips("svc", services, () => svc, (v) => { svc = v; });
+    chips("city", cities, () => city, (v) => { city = v; });
+    $("q").addEventListener("input", renderList);
+    renderList();
+  });
+})();
+</script>
+</body>
+</html>

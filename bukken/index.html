@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>物件 | NewGo Timez</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../watch.css">
+</head>
+<body>
+<script src="../tabs.js" data-active="bukken"></script>
+<main>
+  <header class="page">
+    <h1>物件</h1>
+    <p>ココスマ松本の事業用物件（店舗・事務所／工場・倉庫／事業用建物の売買／貸家／貸地）を毎朝チェック</p>
+    <p id="updated"></p>
+  </header>
+
+  <div class="controls">
+    <div class="chips" id="views"></div>
+    <input id="q" class="search" type="search" placeholder="地名・種別・設備で探す（例: 塩尻、厨房、倉庫）" autocomplete="off" style="margin-top:8px" hidden>
+    <div class="chips" id="cats" hidden></div>
+    <p class="count" id="count"></p>
+  </div>
+  <section><div class="cards two" id="list" style="margin-top:12px"></div></section>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const md = (iso) => { const [, m, d] = (iso || "").split("-"); return m ? `${+m}/${+d}` : ""; };
+  let db = { picks: [], new: [], changed: [], gone: [], items: [] };
+  let view = new URLSearchParams(location.search).get("v") || "picks", cat = "すべて";
+
+  function card(it, extra = "") {
+    const d = it.detail || {};
+    const facts = ["駐車場", "階数", "建物構造", "築年月", "完成年月", "現況", "用途地域"].filter((k) => d[k]).map((k) => `${k} ${esc(d[k])}`).join(" ／ ");
+    const tags = (it.tags || []).map((t) => `<span class="badge${t === "新着" ? " red" : ""}">${esc(t)}</span>`).join("");
+    const q = encodeURIComponent(it.title.replace(/^(松本市|塩尻市)/, "$1 "));
+    return `<article class="card${it.ai_reason ? " hot" : ""}">
+      ${it.image ? `<img class="thumb" src="${esc(it.image)}" alt="" loading="lazy">` : ""}
+      <div class="meta">${esc(it.category)}${it.updated ? ` ／ 更新 ${esc(it.updated)}` : ""}</div>
+      <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+      <div style="font: 700 18px var(--sans); color: var(--red)">${esc(it.price) || "-"} <span style="font-weight:400;font-size:14px;color:var(--ink)">${esc(it.area)}</span></div>
+      ${extra}
+      ${it.ai_reason ? `<div class="note"><b>${esc(it.ai_use || "良さげな理由")}</b>${esc(it.ai_reason)}</div>` : ""}
+      ${facts ? `<div class="meta" style="margin-top:6px">${facts}</div>` : ""}
+      ${it.desc ? `<p class="meta" style="margin:6px 0 0">${esc(it.desc)}</p>` : ""}
+      <div class="badges">${tags}</div>
+      <div class="links"><a class="primary" href="${esc(it.url)}" target="_blank" rel="noopener">物件ページ</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">地図で探す</a></div>
+    </article>`;
+  }
+  const VIEWS = () => [["picks", `良さげ ${db.picks.length}`], ["new", `新着 ${db.new.length}`],
+    ["changed", `値下げ・変更 ${db.changed.length}`], ["gone", `掲載終了 ${db.gone.length}`], ["all", `全件 ${db.items.length}`]];
+
+  function render() {
+    $("views").innerHTML = VIEWS().map(([k, l]) => `<button class="chip" type="button" data-v="${k}" aria-pressed="${k === view}">${l}</button>`).join("");
+    $("q").hidden = $("cats").hidden = view !== "all";
+    let html = "", n = 0;
+    if (view === "picks") { html = db.picks.map((i) => card(i)).join(""); n = db.picks.length; }
+    if (view === "new") { html = db.new.map((i) => card(i)).join(""); n = db.new.length; }
+    if (view === "changed") { html = db.changed.map((i) => card(i, `<div class="meta">前回 ${esc(i.old_price)} → 今回 ${esc(i.price)}</div>`)).join(""); n = db.changed.length; }
+    if (view === "gone") { html = db.gone.map((g) => `<article class="card"><div class="meta">${esc(g.category)} ／ 最後に見た日 ${md(g.last_seen)}</div><h3>${esc(g.title)}</h3><div class="meta">${esc(g.price)} ${esc(g.area)}（決まった可能性）</div></article>`).join(""); n = db.gone.length; }
+    if (view === "all") {
+      const q = $("q").value.trim().toLowerCase();
+      const list = db.items.filter((i) => (cat === "すべて" || i.category === cat)
+        && (!q || [i.title, i.desc, i.category, (i.tags || []).join(" ")].join(" ").toLowerCase().includes(q)));
+      html = list.map((i) => card(i)).join(""); n = list.length;
+    }
+    $("list").innerHTML = html || `<p class="empty">${view === "new" ? "今日の新着はありません" : "該当なし"}</p>`;
+    $("count").textContent = `${n} 件` + (view === "all" ? ` ／ 掲載中 ${db.total} 件` : "");
+  }
+  $("views").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (!b) return; view = b.dataset.v;
+    history.replaceState(null, "", view === "picks" ? location.pathname : `?v=${view}`); render(); });
+  $("cats").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (!b) return; cat = b.dataset.v;
+    document.querySelectorAll("#cats .chip").forEach((x) => x.setAttribute("aria-pressed", x.dataset.v === cat)); render(); });
+  $("q").addEventListener("input", render);
+  fetch("bukken.json?v=" + Date.now()).then((r) => r.json()).then((d) => {
+    db = d;
+    $("updated").textContent = `${md(d.date)} 更新 ／ ${(d.areas || []).join("・")} の掲載中 ${d.total} 件`;
+    const cats = [...new Set(d.items.map((i) => i.category).filter(Boolean))];
+    $("cats").innerHTML = ["すべて", ...cats].map((c) => `<button class="chip" type="button" data-v="${esc(c)}" aria-pressed="${c === cat}">${esc(c)}</button>`).join("");
+    render();
+  });
+})();
+</script>
+</body>
+</html>

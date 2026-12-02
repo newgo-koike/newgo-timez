@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>入札・公募 | NewGo Timez</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../watch.css">
+</head>
+<body>
+<script src="../tabs.js" data-active="nyusatsu"></script>
+<main>
+  <header class="page">
+    <h1>入札・公募</h1>
+    <p>長野県・松本市・塩尻市の公告から、はなひらく（施設外就労・弁当・清掃）とブルーカラス（便利屋）が受けられそうなものを毎朝仕分け</p>
+    <p id="updated"></p>
+  </header>
+
+  <div class="controls">
+    <input id="q" class="search" type="search" placeholder="件名・発注元で探す" autocomplete="off">
+    <div class="chips" id="chips"></div>
+    <p class="count" id="count"></p>
+  </div>
+  <section>
+    <div class="cards" id="list" style="margin-top:12px"></div>
+  </section>
+
+  <section>
+    <h2>仕事を受けるための登録</h2>
+    <div class="box">
+      役所の小さな仕事の多くは、公告ではなく「登録した業者に声がかかる」形で出ます。ここに無い仕事を取りに行くなら、先に登録が要ります。<br>
+      ・<a href="https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/15833.html" target="_blank" rel="noopener">塩尻市 小規模工事等（工事・修繕）受注希望者登録</a>（小さな修繕を受けたい事業者の登録）<br>
+      ・<a href="https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/list37.html" target="_blank" rel="noopener">松本市 入札参加資格審査申請</a><br>
+      ・<a href="https://www.pref.nagano.lg.jp/kensa/kensei/nyusatsu/buppin/index.html" target="_blank" rel="noopener">長野県 物品・委託等調達情報</a>（県の物品・役務は入札情報システムで公開）
+    </div>
+  </section>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const md = (iso) => { const [, m, d] = (iso || "").split("-"); return m ? `${+m}/${+d}` : ""; };
+  const FILTERS = [["fit", "該当だけ"], ["hana", "はなひらく"], ["blue", "ブルーカラス"], ["open", "受付中すべて"], ["all", "すべて"]];
+  let db = { items: [] }, f = new URLSearchParams(location.search).get("f") || "fit";
+  const isFit = (it) => ["はなひらく", "ブルーカラス", "両方"].includes(it.fit);
+
+  function match(it) {
+    switch (f) {
+      case "fit": return isFit(it) && it.status !== "終了";
+      case "hana": return (it.fit === "はなひらく" || it.fit === "両方");
+      case "blue": return (it.fit === "ブルーカラス" || it.fit === "両方");
+      case "open": return it.status === "受付中" && it.fit !== "お知らせ";
+      default: return true;
+    }
+  }
+  function left(deadline) {
+    if (!deadline) return "";
+    const d = Math.ceil((new Date(deadline) - new Date(db.updated)) / 864e5);
+    return d < 0 ? "締切済み" : d === 0 ? "今日締切" : `締切まであと${d}日`;
+  }
+  function card(it) {
+    const fitBadge = isFit(it) ? `<span class="badge red">${esc(it.fit)}</span>` : it.fit ? `<span class="badge">${esc(it.fit)}</span>` : "";
+    const st = it.status ? `<span class="badge ${it.status === "受付中" ? "green" : ""}">${esc(it.status)}</span>` : "";
+    return `<article class="card${isFit(it) ? " hot" : ""}">
+      <div class="badges">${fitBadge}${st}<span class="badge">${esc(it.kind)}</span>${it.first_seen === db.updated ? `<span class="badge red">今日の新着</span>` : ""}</div>
+      <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+      <div class="meta">${esc(it.org)}${it.posted ? ` ／ 掲示 ${md(it.posted)}` : ""}${it.deadline ? ` ／ 締切 ${md(it.deadline)}（${left(it.deadline)}）` : ""}</div>
+      ${it.summary ? `<p style="margin:6px 0 0">${esc(it.summary)}</p>` : ""}
+      ${it.reason ? `<div class="note"><b>受けられそうな理由</b>${esc(it.reason)}</div>` : ""}
+      ${it.requirement ? `<div class="meta" style="margin-top:6px">参加資格: ${esc(it.requirement)}</div>` : ""}
+      <div class="links"><a class="primary" href="${esc(it.url)}" target="_blank" rel="noopener">公告を開く</a></div>
+    </article>`;
+  }
+  function render() {
+    const q = $("q").value.trim().toLowerCase();
+    const list = db.items.filter((it) => match(it) && (!q || (it.title + it.org + (it.summary || "")).toLowerCase().includes(q)));
+    $("list").innerHTML = list.map(card).join("") || `<p class="empty">${f === "fit" ? "いま受けられそうな公告はありません。「すべて」で全件を見られます" : "該当なし"}</p>`;
+    $("count").textContent = `${list.length} 件 ／ 全 ${db.items.length} 件`;
+    document.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.f === f));
+  }
+  $("chips").innerHTML = FILTERS.map(([k, l]) => `<button class="chip" type="button" data-f="${k}">${l}</button>`).join("");
+  $("chips").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (!b) return; f = b.dataset.f;
+    history.replaceState(null, "", f === "fit" ? location.pathname : `?f=${f}`); render(); });
+  $("q").addEventListener("input", render);
+  fetch("bids.json?v=" + Date.now()).then((r) => r.json()).then((d) => {
+    db = d;
+    $("updated").textContent = `${md(d.updated)} 更新` + ((d.errors || []).length ? `（取得できなかった所: ${d.errors.map((e) => e.split(":")[0]).join("・")}）` : "");
+    render();
+  });
+})();
+</script>
+</body>
+</html>

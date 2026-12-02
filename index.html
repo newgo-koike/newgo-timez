@@ -25,7 +25,7 @@
     min-height: 100vh;
   }
   .top-bar {
-    position: sticky; top: 0; z-index: 100;
+    position: sticky; top: var(--tabs-h, 0); z-index: 100;
     background: #0a0a0a; color: #f0ebdb;
     padding: 12px 16px;
     display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
@@ -89,6 +89,7 @@
 </style>
 </head>
 <body>
+<script src="tabs.js" data-base="./" data-active="paper"></script>
 
 <div class="top-bar">
   <div class="brand">NewGo Timez<small>バックナンバー</small></div>

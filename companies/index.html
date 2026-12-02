@@ -28,7 +28,7 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px 64px; }
 header { text-align: center; padding: 28px 0 16px; border-bottom: 4px double var(--ink); }
 header h1 { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: .12em; }
 header p { margin: 6px 0 0; font: var(--fs-small)/1.6 var(--sans); color: var(--sub); }
-.controls { position: sticky; top: 0; z-index: 5; background: var(--paper); padding: 12px 0 10px;
+.controls { position: sticky; top: var(--tabs-h, 44px); z-index: 5; background: var(--paper); padding: 12px 0 10px;
             border-bottom: 1px solid var(--line); }
 .search { width: 100%; padding: 10px 12px; font: 16px var(--sans); border: 1px solid var(--line);
           border-radius: var(--radius); background: var(--card); color: var(--ink); }
@@ -65,7 +65,10 @@ section h2 { font-size: 15px; font-family: var(--sans); letter-spacing: .2em; bo
 .numbers { font: 500 var(--fs-small) var(--sans); background: var(--paper); padding: 6px 8px; border-radius: 4px; margin: 6px 0; }
 .talk { margin: 10px 0 4px; padding: 10px 12px; background: var(--red-soft); border-radius: 4px; font-size: 15px; }
 .talk::before { content: "話のきっかけ"; display: block; font: 700 11px var(--sans); color: var(--red); letter-spacing: .1em; }
-.src { font: var(--fs-small) var(--sans); margin-top: 6px; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.links a { font: 500 var(--fs-small)/1 var(--sans); text-decoration: none; padding: 8px 10px;
+           border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: var(--paper); }
+.links a.primary { border-color: var(--red); color: var(--red); }
 details { margin-top: 8px; font: var(--fs-small)/1.6 var(--sans); }
 details li { margin: 4px 0; }
 .empty { text-align: center; color: var(--sub); font-family: var(--sans); padding: 32px 0; }
@@ -73,6 +76,7 @@ details li { margin: 4px 0; }
 </style>
 </head>
 <body>
+<script src="../tabs.js" data-active="companies"></script>
 <div class="top"><a href="../">NEWGO TIMEZ</a><span id="updated">COMPANY WATCH</span></div>
 <main>
   <header>
@@ -140,6 +144,19 @@ details li { margin: 4px 0; }
     return q.toLowerCase().split(/\s+/).every((w) => hay.includes(w));
   }
 
+  // 調べる導線は社名から機械的に作る（公式サイトと PR TIMES の一覧は分かる会社だけ）
+  function links(c, h) {
+    const q = encodeURIComponent(c.name.replace(/株式会社|（株）|\(株\)/g, "").trim());
+    const a = (href, label, cls = "") => `<a class="${cls}" href="${esc(href)}" target="_blank" rel="noopener">${label}</a>`;
+    return [
+      c.homepage && a(c.homepage, "公式サイト", "primary"),
+      h.source_url && h.source_url !== c.homepage && a(h.source_url, `記事（${esc(h.source || "出典")}）`),
+      c.prtimes && a(c.prtimes, "PR TIMES の発表一覧"),
+      a(`https://news.google.com/search?q=${q}&hl=ja&gl=JP&ceid=JP:ja`, "ニュースを探す"),
+      a(`https://www.google.com/search?q=${q}`, "Google で調べる"),
+    ].filter(Boolean).join("");
+  }
+
   function card(c) {
     const isNew = c.last_seen === db.updated;
     const h = (c.history || [])[0] || {};
@@ -157,7 +174,7 @@ details li { margin: 4px 0; }
       ${h.why_now ? `<p class="why"><b>${md(h.news_date) || "最近"}</b>${esc(h.why_now)}</p>` : ""}
       ${h.numbers ? `<div class="numbers">${esc(h.numbers)}</div>` : ""}
       ${c.talk ? `<div class="talk">${esc(c.talk)}</div>` : ""}
-      ${h.source_url ? `<div class="src">出典: <a href="${esc(h.source_url)}" target="_blank" rel="noopener">${esc(h.source || "記事")}</a></div>` : ""}
+      <div class="links">${links(c, h)}</div>
       ${older.length ? `<details><summary>過去の話題 ${older.length} 件</summary><ul>${older.map((o) =>
         `<li>${md(o.news_date)} ${esc(o.why_now)} ${o.source_url ? `<a href="${esc(o.source_url)}" target="_blank" rel="noopener">${esc(o.source || "出典")}</a>` : ""}</li>`).join("")}</ul></details>` : ""}
     </article>`;
