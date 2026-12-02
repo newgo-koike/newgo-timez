@@ -1,6 +1,186 @@
 {
  "companies": [
   {
+   "name": "株式会社Ｂｅｙｏｎｔ",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-11",
+     "why_now": "2026-12-11にグロース市場で上場予定",
+     "numbers": "上場日:2026-12-11、コード:674A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://beyont.jp/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "AI導入支援",
+   "what": "AIエージェント等の先端技術の実装・定着・育成支援",
+   "talk": "BeyontがAI導入支援で上場予定",
+   "tags": [
+    "IPO",
+    "スタートアップ"
+   ],
+   "last_seen": "2026-12-03",
+   "homepage": "https://beyont.jp/"
+  },
+  {
+   "name": "株式会社GROWTH VERSE",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定",
+     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://growth-verse.ai/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "AIプラットフォーム",
+   "what": "マーケティングAIエージェント『AIMSTAR』等の統合AI提供",
+   "talk": "GROWTH VERSEがマーケAIで上場予定",
+   "tags": [
+    "IPO",
+    "スタートアップ"
+   ],
+   "last_seen": "2026-12-03",
+   "homepage": "https://growth-verse.ai/"
+  },
+  {
+   "name": "株式会社WHI Holdings",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-15",
+     "why_now": "2026-12-15にプライム市場で上場予定",
+     "numbers": "上場日:2026-12-15、コード:679A、市場:プライム",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.whi-holdings.co.jp/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "HRテック",
+   "what": "HRテックを通じて人材の真価を引き出す事業活動",
+   "talk": "WHI Holdingsがプライム上場予定と発表",
+   "tags": [
+    "IPO",
+    "中小"
+   ],
+   "last_seen": "2026-12-03",
+   "homepage": "https://www.whi-holdings.co.jp/"
+  },
+  {
+   "name": "株式会社Ｂｅｒｒｙ",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定、医療分野で急成長と紹介",
+     "numbers": "上場日:2026-12-18、コード:681A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.berryinc.co.jp",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "医療機器",
+   "what": "3Dプリントで赤ちゃんの頭蓋矯正ヘルメット等を製造販売",
+   "talk": "Berryが赤ちゃん用ヘルメットで上場予定、注目企業",
+   "tags": [
+    "IPO",
+    "急成長"
+   ],
+   "last_seen": "2026-12-03",
+   "homepage": "https://www.berryinc.co.jp"
+  },
+  {
+   "name": "信濃毎日新聞株式会社",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "news_date": "2026-12-03",
+     "why_now": "地域版スーパーアプリの共同事業化に向け合弁会社設立を発表",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000122.000092002.html",
+     "seen": "2026-12-03"
+    }
+   ],
+   "region": "長野県",
+   "industry": "新聞社",
+   "what": "長野県向けの地域版スーパーアプリ事業で合弁会社の設立",
+   "talk": "信濃毎日が長野で地域版スーパーアプリの合弁設立",
+   "tags": [
+    "地域",
+    "提携",
+    "新規事業",
+    "長野"
+   ],
+   "last_seen": "2026-12-03",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/92002"
+  },
+  {
+   "name": "Ｍ＆Ａロイヤルアドバイザリー（株）",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "news_date": "2026-12-03",
+     "why_now": "グロース市場へ新規上場（上場日 2026-12-03）",
+     "numbers": "上場日 2026-12-03、コード 669A、市場 グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://ma-la.co.jp/",
+     "seen": "2026-12-03"
+    }
+   ],
+   "homepage": "https://ma-la.co.jp/",
+   "talk": "M&Aロイヤルアドバイザリーが本日グロース上場",
+   "tags": [
+    "IPO"
+   ],
+   "last_seen": "2026-12-03"
+  },
+  {
+   "name": "ＮＯＴＡ（株）",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "グロース上場予定（上場日 2026-12-09）で注目",
+     "numbers": "上場日 2026-12-09、コード 673A、市場 グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://nota.com/",
+     "seen": "2026-12-03"
+    }
+   ],
+   "homepage": "https://nota.com/",
+   "industry": "宿泊業",
+   "what": "ホテルから住宅・移動・街づくりへ展開する事業展開",
+   "talk": "NOTAがグロース上場予定で注目",
+   "tags": [
+    "IPO"
+   ],
+   "last_seen": "2026-12-03"
+  },
+  {
+   "name": "スマートニュース（株）",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "news_date": "2026-12-15",
+     "why_now": "グロース上場予定（上場日 2026-12-15）で話題",
+     "numbers": "上場日 2026-12-15、コード 676A、市場 グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://about.smartnews.com/ja/",
+     "seen": "2026-12-03"
+    }
+   ],
+   "homepage": "https://about.smartnews.com/ja/",
+   "talk": "スマートニュースが12/15にグロース上場予定",
+   "tags": [
+    "IPO"
+   ],
+   "last_seen": "2026-12-03"
+  },
+  {
    "name": "パパゲーノ",
    "first_seen": "2026-12-02",
    "history": [
@@ -47,98 +227,6 @@
    ],
    "last_seen": "2026-12-02",
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/143654"
-  },
-  {
-   "name": "株式会社Ｂｅｙｏｎｔ",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-11",
-     "why_now": "2026-12-11にグロース市場で上場予定",
-     "numbers": "上場日:2026-12-11、コード:674A、市場:グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://beyont.jp/",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "AI導入支援",
-   "what": "AIエージェント等の実装・定着・育成支援",
-   "talk": "Beyontが12/11にグロース上場予定",
-   "tags": [
-    "IPO",
-    "スタートアップ"
-   ],
-   "last_seen": "2026-12-02",
-   "homepage": "https://beyont.jp/"
-  },
-  {
-   "name": "株式会社GROWTH VERSE",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-18",
-     "why_now": "2026-12-18にグロース市場で上場予定",
-     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://growth-verse.ai/",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "AIマーケ",
-   "what": "マーケティングAIエージェント『AIMSTAR』等の提供",
-   "talk": "GROWTH VERSEが12/18グロース上場予定",
-   "tags": [
-    "IPO",
-    "スタートアップ"
-   ],
-   "last_seen": "2026-12-02",
-   "homepage": "https://growth-verse.ai/"
-  },
-  {
-   "name": "株式会社WHI Holdings",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-15",
-     "why_now": "2026-12-15にプライム市場で上場予定",
-     "numbers": "上場日:2026-12-15、コード:679A、市場:プライム",
-     "source": "JPX 新規上場",
-     "source_url": "https://www.whi-holdings.co.jp/",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "HRテック",
-   "what": "HRテックを通じて人材の価値向上を目指す事業",
-   "talk": "WHI Holdingsが12/15プライム上場予定",
-   "tags": [
-    "IPO",
-    "中小"
-   ],
-   "last_seen": "2026-12-02",
-   "homepage": "https://www.whi-holdings.co.jp/"
-  },
-  {
-   "name": "株式会社Ｂｅｒｒｙ",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-18",
-     "why_now": "2026-12-18にグロース市場で上場予定、医療分野で急成長と紹介",
-     "numbers": "上場日:2026-12-18、コード:681A、市場:グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://www.berryinc.co.jp",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "医療機器",
-   "what": "3Dプリントで頭蓋矯正ヘルメットを製造販売、診断アプリも展開",
-   "talk": "Berryが医療機器で12/18グロース上場予定",
-   "tags": [
-    "IPO",
-    "急成長"
-   ],
-   "last_seen": "2026-12-02",
-   "homepage": "https://www.berryinc.co.jp"
   },
   {
    "name": "八十二長野銀行",
@@ -188,5 +276,5 @@
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/52784"
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
