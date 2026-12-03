@@ -94,7 +94,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp//noson/20261118proposal.html",
@@ -7009,6 +7009,6 @@
    "listed": true
   }
  ],
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "errors": []
 }

@@ -1,16 +1,6 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "upcoming": [
-  {
-   "listing_date": "2026-12-03",
-   "approval_date": "2026-10-29",
-   "name": "Ｍ＆Ａロイヤルアドバイザリー（株）",
-   "code": "669A",
-   "homepage": "https://ma-la.co.jp/",
-   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002k14w-att/12M&ALoyalAdvisory-Outline.pdf",
-   "market": "グロース",
-   "description": ""
-  },
   {
    "listing_date": "2026-12-09",
    "approval_date": "2026-11-06",
@@ -113,6 +103,16 @@
   }
  ],
  "recent": [
+  {
+   "listing_date": "2026-12-03",
+   "approval_date": "2026-10-29",
+   "name": "Ｍ＆Ａロイヤルアドバイザリー（株）",
+   "code": "669A",
+   "homepage": "https://ma-la.co.jp/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002k14w-att/12M&ALoyalAdvisory-Outline.pdf",
+   "market": "グロース",
+   "description": ""
+  },
   {
    "listing_date": "2026-11-30",
    "approval_date": "2026-10-26",
