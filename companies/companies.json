@@ -13,15 +13,199 @@
      "seen": "2026-12-02"
     }
    ],
-   "industry": "AI導入支援",
-   "what": "AIエージェント等の先端技術の実装・定着・育成支援",
-   "talk": "BeyontがAI導入支援で上場予定",
+   "industry": "AI支援",
+   "what": "AIエージェントの実装・定着・育成を通じた企業変革支援",
+   "talk": "Beyont、AIエージェント支援で12月上場予定",
    "tags": [
     "IPO",
-    "スタートアップ"
+    "スタートアップ",
+    "急成長"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "homepage": "https://beyont.jp/"
+  },
+  {
+   "name": "株式会社WHI Holdings",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-15",
+     "why_now": "2026-12-15にプライム市場で上場予定",
+     "numbers": "上場日:2026-12-15、コード:679A、市場:プライム",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.whi-holdings.co.jp/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "HR",
+   "what": "HRテックを通じて人材の真価を高める事業",
+   "talk": "WHI Holdings、プライム上場予定のHRテック",
+   "tags": [
+    "IPO",
+    "中小",
+    "急成長"
+   ],
+   "last_seen": "2026-12-07",
+   "homepage": "https://www.whi-holdings.co.jp/"
+  },
+  {
+   "name": "株式会社Ｂｅｒｒｙ",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "グロース市場での上場予定により注目度上昇",
+     "numbers": "上場日：2026-12-18 市場：グロース コード：681A",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.berryinc.co.jp/",
+     "seen": "2026-12-07"
+    },
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定、医療分野で急成長と紹介",
+     "numbers": "上場日:2026-12-18、コード:681A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.berryinc.co.jp",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "医療機器",
+   "what": "3Dプリントと3Dデータ解析で頭蓋形状矯正ヘルメット等を製造販売、AI診断アプリや治療プラットフォーム展開",
+   "talk": "Berry、グロース上場予定の医療3Dベンチャー",
+   "tags": [
+    "IPO",
+    "スタートアップ",
+    "急成長"
+   ],
+   "last_seen": "2026-12-07",
+   "homepage": "https://www.berryinc.co.jp"
+  },
+  {
+   "name": "ＮＯＴＡ（株）",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "グロース上場予定（上場日 2026-12-09）で注目",
+     "numbers": "上場日 2026-12-09、コード 673A、市場 グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://nota.com/",
+     "seen": "2026-12-03"
+    }
+   ],
+   "homepage": "https://nota.com/",
+   "industry": "宿泊",
+   "what": "ホテル事業を起点に住宅、移動、街づくりへ展開する事業",
+   "talk": "NOTA、ホテル発で事業領域拡張中（上場間近）",
+   "tags": [
+    "IPO",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "name": "株式会社Entaar",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-07",
+     "why_now": "グローバル・ブレインがリードインベスターとして出資",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000639.000047342.html",
+     "seen": "2026-12-07"
+    },
+    {
+     "news_date": "2026-12-02",
+     "why_now": "シリーズAで約14億円を調達、ディストリビューション構想を発表",
+     "numbers": "調達額:約14億円（シリーズA）",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000034.000143654.html",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "IT商社",
+   "what": "AIネイティブなIT総合商社",
+   "talk": "Entaarへグローバル・ブレインの出資",
+   "tags": [
+    "スタートアップ",
+    "急成長",
+    "資金調達"
+   ],
+   "last_seen": "2026-12-07",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/47342"
+  },
+  {
+   "name": "カサナレ株式会社",
+   "first_seen": "2026-12-07",
+   "history": [
+    {
+     "news_date": "2026-12-07",
+     "why_now": "グローバル・ブレインらを引受先にシリーズAファーストクローズで資金調達",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000117.000114769.html",
+     "seen": "2026-12-07"
+    }
+   ],
+   "region": "東京都渋谷区",
+   "industry": "AI基盤",
+   "what": "企業データや判断基準をAIが参照できる形に変換するバックエンド提供",
+   "talk": "カサナレ、シリーズAで資金調達",
+   "tags": [
+    "スタートアップ",
+    "資金調達"
+   ],
+   "last_seen": "2026-12-07",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/114769"
+  },
+  {
+   "name": "株式会社SkyDrive",
+   "first_seen": "2026-12-07",
+   "history": [
+    {
+     "news_date": "2026-12-07",
+     "why_now": "米フロリダ・マイアミやタイで観光フライト事業に向けLOIや構想を推進",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000269.000038857.html",
+     "seen": "2026-12-07"
+    }
+   ],
+   "region": "愛知県豊田市",
+   "industry": "空飛ぶ車",
+   "what": "コンパクトな空飛ぶクルマの開発・製造・販売",
+   "talk": "SkyDrive、海外で観光フライト事業推進",
+   "tags": [
+    "スタートアップ",
+    "提携",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-07",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/38857"
+  },
+  {
+   "name": "（株）FOLIOホールディングス",
+   "first_seen": "2026-12-07",
+   "history": [
+    {
+     "news_date": "2026-12-17",
+     "why_now": "グループ再編と上場予定により金融ソリューション領域での存在感拡大",
+     "numbers": "上場日：2026-12-17 市場：グロース コード：677A",
+     "source": "JPX 新規上場",
+     "source_url": "https://folio-hd.com/",
+     "seen": "2026-12-07"
+    }
+   ],
+   "homepage": "https://folio-hd.com/",
+   "industry": "金融",
+   "what": "FOLIOやAlpacaTech等を擁する金融ソリューションの持株会社",
+   "talk": "FOLIOホールディングス、12月上場予定の金融持株会社",
+   "tags": [
+    "IPO",
+    "急成長"
+   ],
+   "last_seen": "2026-12-07"
   },
   {
    "name": "株式会社GROWTH VERSE",
@@ -45,52 +229,6 @@
    ],
    "last_seen": "2026-12-03",
    "homepage": "https://growth-verse.ai/"
-  },
-  {
-   "name": "株式会社WHI Holdings",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-15",
-     "why_now": "2026-12-15にプライム市場で上場予定",
-     "numbers": "上場日:2026-12-15、コード:679A、市場:プライム",
-     "source": "JPX 新規上場",
-     "source_url": "https://www.whi-holdings.co.jp/",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "HRテック",
-   "what": "HRテックを通じて人材の真価を引き出す事業活動",
-   "talk": "WHI Holdingsがプライム上場予定と発表",
-   "tags": [
-    "IPO",
-    "中小"
-   ],
-   "last_seen": "2026-12-03",
-   "homepage": "https://www.whi-holdings.co.jp/"
-  },
-  {
-   "name": "株式会社Ｂｅｒｒｙ",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-18",
-     "why_now": "2026-12-18にグロース市場で上場予定、医療分野で急成長と紹介",
-     "numbers": "上場日:2026-12-18、コード:681A、市場:グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://www.berryinc.co.jp",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "医療機器",
-   "what": "3Dプリントで赤ちゃんの頭蓋矯正ヘルメット等を製造販売",
-   "talk": "Berryが赤ちゃん用ヘルメットで上場予定、注目企業",
-   "tags": [
-    "IPO",
-    "急成長"
-   ],
-   "last_seen": "2026-12-03",
-   "homepage": "https://www.berryinc.co.jp"
   },
   {
    "name": "信濃毎日新聞株式会社",
@@ -133,28 +271,6 @@
    ],
    "homepage": "https://ma-la.co.jp/",
    "talk": "M&Aロイヤルアドバイザリーが本日グロース上場",
-   "tags": [
-    "IPO"
-   ],
-   "last_seen": "2026-12-03"
-  },
-  {
-   "name": "ＮＯＴＡ（株）",
-   "first_seen": "2026-12-03",
-   "history": [
-    {
-     "news_date": "2026-12-09",
-     "why_now": "グロース上場予定（上場日 2026-12-09）で注目",
-     "numbers": "上場日 2026-12-09、コード 673A、市場 グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://nota.com/",
-     "seen": "2026-12-03"
-    }
-   ],
-   "homepage": "https://nota.com/",
-   "industry": "宿泊業",
-   "what": "ホテルから住宅・移動・街づくりへ展開する事業展開",
-   "talk": "NOTAがグロース上場予定で注目",
    "tags": [
     "IPO"
    ],
@@ -205,30 +321,6 @@
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/98762"
   },
   {
-   "name": "株式会社Entaar",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-02",
-     "why_now": "シリーズAで約14億円を調達、ディストリビューション構想を発表",
-     "numbers": "調達額:約14億円（シリーズA）",
-     "source": "PR TIMES",
-     "source_url": "https://prtimes.jp/main/html/rd/p/000000034.000143654.html",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "テック流通",
-   "what": "テクノロジー流通プラットフォームを展開",
-   "talk": "EntaarがシリーズAで約14億円を調達",
-   "tags": [
-    "スタートアップ",
-    "急成長",
-    "資金調達"
-   ],
-   "last_seen": "2026-12-02",
-   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/143654"
-  },
-  {
    "name": "八十二長野銀行",
    "first_seen": "2026-12-02",
    "history": [
@@ -276,5 +368,5 @@
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/52784"
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-07"
 }
