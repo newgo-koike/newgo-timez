@@ -13,16 +13,198 @@
      "seen": "2026-12-02"
     }
    ],
-   "industry": "AI支援",
-   "what": "AIエージェントの実装・定着・育成を通じた企業変革支援",
-   "talk": "Beyont、AIエージェント支援で12月上場予定",
+   "industry": "AI導入支援",
+   "what": "AIエージェント等の実装・定着・育成を通じた企業変革支援",
+   "talk": "Beyont、12/11にグロース上場予定",
    "tags": [
     "IPO",
+    "グロース",
     "スタートアップ",
     "急成長"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "homepage": "https://beyont.jp/"
+  },
+  {
+   "name": "株式会社Ｂｅｒｒｙ",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "グロース市場での上場予定により注目度上昇",
+     "numbers": "上場日：2026-12-18 市場：グロース コード：681A",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.berryinc.co.jp/",
+     "seen": "2026-12-07"
+    },
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定、医療分野で急成長と紹介",
+     "numbers": "上場日:2026-12-18、コード:681A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://www.berryinc.co.jp",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "医療機器",
+   "what": "3Dプリントで頭蓋形状矯正ヘルメットを製造販売、AI診断アプリ等を展開",
+   "talk": "Berry、医療機器×AIで上場予定",
+   "tags": [
+    "IPO",
+    "グロース",
+    "スタートアップ",
+    "急成長"
+   ],
+   "last_seen": "2026-12-08",
+   "homepage": "https://www.berryinc.co.jp"
+  },
+  {
+   "name": "株式会社GROWTH VERSE",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定",
+     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://growth-verse.ai/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "AIプラット",
+   "what": "マーケティングAIエージェント『AIMSTAR』等の統合AIプラットフォーム提供",
+   "talk": "GROWTH VERSE、AIで事業成長支援",
+   "tags": [
+    "IPO",
+    "グロース",
+    "スタートアップ"
+   ],
+   "last_seen": "2026-12-08",
+   "homepage": "https://growth-verse.ai/"
+  },
+  {
+   "name": "スマートニュース（株）",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "news_date": "2026-12-15",
+     "why_now": "グロース上場予定（上場日 2026-12-15）で話題",
+     "numbers": "上場日 2026-12-15、コード 676A、市場 グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://about.smartnews.com/ja/",
+     "seen": "2026-12-03"
+    }
+   ],
+   "homepage": "https://about.smartnews.com/ja/",
+   "talk": "SmartNewsが12/15グロース上場予定",
+   "tags": [
+    "IPO",
+    "グロース",
+    "急成長"
+   ],
+   "last_seen": "2026-12-08",
+   "industry": "ニュース配信",
+   "what": "ニュースアプリ『SmartNews』等の情報配信サービス提供"
+  },
+  {
+   "name": "株式会社KakuKaku",
+   "first_seen": "2026-12-08",
+   "history": [
+    {
+     "news_date": "2026-12-08",
+     "why_now": "Naftyを全面リニューアルし正式導入開始",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000009.000185631.html",
+     "seen": "2026-12-08"
+    }
+   ],
+   "region": "滋賀県大津市",
+   "industry": "シフトAI",
+   "what": "医療・介護施設向けAIシフト作成サービス『Nafty』の提供",
+   "talk": "医療・介護のシフトAI、Nafty刷新",
+   "tags": [
+    "AI導入支援",
+    "中小",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-08",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/185631"
+  },
+  {
+   "name": "VISH株式会社",
+   "first_seen": "2026-12-08",
+   "history": [
+    {
+     "news_date": "2026-12-08",
+     "why_now": "事業所自己評価アンケート機能をリリース",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000151.000042253.html",
+     "seen": "2026-12-08"
+    }
+   ],
+   "region": "愛知県名古屋市",
+   "industry": "福祉クラウド",
+   "what": "児童発達支援・放デイ向けクラウド『コノベル』の提供",
+   "talk": "放デイ向けクラウドの新機能リリース",
+   "tags": [
+    "中小",
+    "新規事業",
+    "福祉"
+   ],
+   "last_seen": "2026-12-08",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/42253"
+  },
+  {
+   "name": "Polimill株式会社",
+   "first_seen": "2026-12-08",
+   "history": [
+    {
+     "news_date": "2026-12-08",
+     "why_now": "宮城県富谷市で自治体職員向け研修を実施",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000844.000088829.html",
+     "seen": "2026-12-08"
+    }
+   ],
+   "region": "東京都港区",
+   "industry": "AI研修",
+   "what": "生成AI（QommonsAI）を用いた自治体・職員向けの研修実施",
+   "talk": "自治体向けの生成AI研修を実施",
+   "tags": [
+    "AI導入支援",
+    "中小",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-08",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/88829"
+  },
+  {
+   "name": "株式会社Sales Marker",
+   "first_seen": "2026-12-08",
+   "history": [
+    {
+     "news_date": "2026-12-08",
+     "why_now": "営業向け新サービス『Revenue AI』を発表しロゴを刷新",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000244.000097462.html",
+     "seen": "2026-12-08"
+    }
+   ],
+   "region": "東京都渋谷区",
+   "industry": "営業AI",
+   "what": "営業のAI活用を売上成長へつなげるソリューション提供",
+   "talk": "Sales Markerが営業向けAI新サービス発表",
+   "tags": [
+    "AI導入支援",
+    "中小",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-08",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/97462"
   },
   {
    "name": "株式会社WHI Holdings",
@@ -47,38 +229,6 @@
    ],
    "last_seen": "2026-12-07",
    "homepage": "https://www.whi-holdings.co.jp/"
-  },
-  {
-   "name": "株式会社Ｂｅｒｒｙ",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-18",
-     "why_now": "グロース市場での上場予定により注目度上昇",
-     "numbers": "上場日：2026-12-18 市場：グロース コード：681A",
-     "source": "JPX 新規上場",
-     "source_url": "https://www.berryinc.co.jp/",
-     "seen": "2026-12-07"
-    },
-    {
-     "news_date": "2026-12-18",
-     "why_now": "2026-12-18にグロース市場で上場予定、医療分野で急成長と紹介",
-     "numbers": "上場日:2026-12-18、コード:681A、市場:グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://www.berryinc.co.jp",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "医療機器",
-   "what": "3Dプリントと3Dデータ解析で頭蓋形状矯正ヘルメット等を製造販売、AI診断アプリや治療プラットフォーム展開",
-   "talk": "Berry、グロース上場予定の医療3Dベンチャー",
-   "tags": [
-    "IPO",
-    "スタートアップ",
-    "急成長"
-   ],
-   "last_seen": "2026-12-07",
-   "homepage": "https://www.berryinc.co.jp"
   },
   {
    "name": "ＮＯＴＡ（株）",
@@ -208,29 +358,6 @@
    "last_seen": "2026-12-07"
   },
   {
-   "name": "株式会社GROWTH VERSE",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-18",
-     "why_now": "2026-12-18にグロース市場で上場予定",
-     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://growth-verse.ai/",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "AIプラットフォーム",
-   "what": "マーケティングAIエージェント『AIMSTAR』等の統合AI提供",
-   "talk": "GROWTH VERSEがマーケAIで上場予定",
-   "tags": [
-    "IPO",
-    "スタートアップ"
-   ],
-   "last_seen": "2026-12-03",
-   "homepage": "https://growth-verse.ai/"
-  },
-  {
    "name": "信濃毎日新聞株式会社",
    "first_seen": "2026-12-03",
    "history": [
@@ -271,26 +398,6 @@
    ],
    "homepage": "https://ma-la.co.jp/",
    "talk": "M&Aロイヤルアドバイザリーが本日グロース上場",
-   "tags": [
-    "IPO"
-   ],
-   "last_seen": "2026-12-03"
-  },
-  {
-   "name": "スマートニュース（株）",
-   "first_seen": "2026-12-03",
-   "history": [
-    {
-     "news_date": "2026-12-15",
-     "why_now": "グロース上場予定（上場日 2026-12-15）で話題",
-     "numbers": "上場日 2026-12-15、コード 676A、市場 グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://about.smartnews.com/ja/",
-     "seen": "2026-12-03"
-    }
-   ],
-   "homepage": "https://about.smartnews.com/ja/",
-   "talk": "スマートニュースが12/15にグロース上場予定",
    "tags": [
     "IPO"
    ],
@@ -368,5 +475,5 @@
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/52784"
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
