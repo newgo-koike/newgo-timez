@@ -13,16 +13,17 @@
      "seen": "2026-12-02"
     }
    ],
-   "industry": "AI導入支援",
-   "what": "AIエージェント等の実装・定着・育成を通じた企業変革支援",
-   "talk": "Beyont、12/11にグロース上場予定",
+   "industry": "AI支援",
+   "what": "AIエージェント等の実装・定着・育成支援",
+   "talk": "AIエージェント支援でグロース上場予定",
    "tags": [
     "IPO",
     "グロース",
     "スタートアップ",
+    "中小",
     "急成長"
    ],
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "homepage": "https://beyont.jp/"
   },
   {
@@ -47,16 +48,160 @@
     }
    ],
    "industry": "医療機器",
-   "what": "3Dプリントで頭蓋形状矯正ヘルメットを製造販売、AI診断アプリ等を展開",
-   "talk": "Berry、医療機器×AIで上場予定",
+   "what": "3Dプリントによる頭蓋形状矯正ヘルメット等の製造販売と診断プラットフォーム",
+   "talk": "赤ちゃん用ヘルメットとAI診断で上場予定の医療ベンチャー",
    "tags": [
     "IPO",
     "グロース",
     "スタートアップ",
     "急成長"
    ],
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "homepage": "https://www.berryinc.co.jp"
+  },
+  {
+   "name": "フロンティア・スピリット",
+   "first_seen": "2026-12-09",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "信州大との共同研究で焼却熱の二段階活用を検証",
+     "numbers": "",
+     "source": "信濃毎日",
+     "source_url": "https://www.shinmai.co.jp/news/article/gf01dcbvjro6gaeo67bpoml0",
+     "seen": "2026-12-09"
+    }
+   ],
+   "region": "長野県松本市",
+   "industry": "廃棄物処理",
+   "what": "産業廃棄物処理と焼却熱の利活用研究",
+   "talk": "焼却熱を発電・農業利用に活かす共同研究",
+   "tags": [
+    "地域",
+    "提携",
+    "長野"
+   ],
+   "last_seen": "2026-12-09"
+  },
+  {
+   "name": "株式会社AOHA LAB",
+   "first_seen": "2026-12-09",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "2026年11月設立、2027年1月から本格開始予定",
+     "numbers": "設立:2026-11-15; 対象:従業員300名以下",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000008.000195394.html",
+     "seen": "2026-12-09"
+    }
+   ],
+   "industry": "AI研修",
+   "what": "従業員規模の小さい企業向けのAI研修・開発支援",
+   "talk": "中小向けAI研修を始める新会社",
+   "tags": [
+    "スタートアップ",
+    "中小",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-09",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/195394"
+  },
+  {
+   "name": "イグアルファン株式会社",
+   "first_seen": "2026-12-09",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "AMED採択とシードで総額10億円の資金調達完了",
+     "numbers": "資金調達:10億円",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000004.000174854.html",
+     "seen": "2026-12-09"
+    }
+   ],
+   "region": "東京都文京区",
+   "industry": "創薬",
+   "what": "創薬ベンチャー",
+   "talk": "AMED採択と10億円シード調達の創薬ベンチャー",
+   "tags": [
+    "スタートアップ",
+    "中小",
+    "資金調達"
+   ],
+   "last_seen": "2026-12-09",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/174854"
+  },
+  {
+   "name": "大賀薬局",
+   "first_seen": "2026-12-09",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "全121店舗に募金用PayPay QRコードを設置",
+     "numbers": "121店舗",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000036.000168233.html",
+     "seen": "2026-12-09"
+    }
+   ],
+   "industry": "薬局",
+   "what": "薬局チェーンの運営と地域貢献活動",
+   "talk": "121店舗で募金QRを設置した薬局チェーン",
+   "tags": [
+    "中小",
+    "提携"
+   ],
+   "last_seen": "2026-12-09",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/168233"
+  },
+  {
+   "name": "株式会社Bridge",
+   "first_seen": "2026-12-09",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "全国13都道府県19拠点に防災備蓄を設置し備えを強化",
+     "numbers": "13都道府県、19拠点",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000011.000180695.html",
+     "seen": "2026-12-09"
+    }
+   ],
+   "region": "高知県高知市",
+   "industry": "訪問看護",
+   "what": "訪問看護グループ運営と事業所の災害備蓄整備",
+   "talk": "訪問看護で全国拠点に防災備蓄を配置",
+   "tags": [
+    "中小",
+    "地域"
+   ],
+   "last_seen": "2026-12-09",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/180695"
+  },
+  {
+   "name": "合同会社AUTOCARE",
+   "first_seen": "2026-12-09",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "介護現場のAI活用格差解消のため介護専用アプリを無料公開",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000036.000057750.html",
+     "seen": "2026-12-09"
+    }
+   ],
+   "region": "福岡県北九州市",
+   "industry": "介護",
+   "what": "介護現場向けのAIミニアプリの提供",
+   "talk": "介護現場向けの無料AIミニアプリを公開",
+   "tags": [
+    "中小",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-09",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/57750"
   },
   {
    "name": "株式会社GROWTH VERSE",
@@ -475,5 +620,5 @@
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/52784"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
