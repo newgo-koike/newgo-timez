@@ -4,88 +4,40 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NewGo Timez バックナンバー</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
 <style>
+  /* 2026-12-09 に全面刷新: 朝刊（newspaper-v10.html）と同じ明るい面。外枠は紙面と同じ背景色にして継ぎ目を消す */
   :root {
-    --paper: #f5efe0;
-    --ink: #1a1a1a;
-    --ink-sub: #555;
-    --ink-mute: #888;
-    --line: #c9bfa8;
-    --line-strong: #1a1a1a;
-    --accent: #8b1a1a;
-    --chip: #ebe4d2;
+    --bg: #f4f6f9; --card: #ffffff; --ink: #121826; --sub: #5b6575; --mute: #8992a3; --line: #e6e9ef;
+    --brand: #e5484d; --brand-2: #f76b15;
+    --shadow: 0 1px 2px rgba(18,24,38,.04), 0 8px 24px rgba(18,24,38,.06);
+    --sans: "Noto Sans JP", "Hiragino Sans", sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: "Noto Serif JP", "Hiragino Mincho ProN", serif;
-    background: #2c2620;
-    color: var(--ink);
-    line-height: 1.7;
-    min-height: 100vh;
-  }
-  .top-bar {
-    position: sticky; top: var(--tabs-h, 0); z-index: 100;
-    background: #0a0a0a; color: #f0ebdb;
-    padding: 12px 16px;
-    display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
-    box-shadow: 0 2px 8px rgba(0,0,0,.5);
-  }
-  .brand { font-family: "Playfair Display", "Noto Serif JP", serif; font-weight: 900; font-size: 18px; letter-spacing: 0.05em; flex-shrink: 0; }
-  .brand small { font-size: 10px; font-weight: 400; letter-spacing: 0.2em; opacity: 0.7; margin-left: 6px; vertical-align: middle; }
-  .selectors { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; flex: 1; justify-content: flex-end; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.7; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+  .top-bar { max-width: 1040px; margin: 0 auto; padding: 12px 16px 4px; display: flex; align-items: center; gap: 10px; }
+  .brand { display: none; }
+  .selectors { display: flex; gap: 8px; align-items: center; flex: 1; }
   select {
-    background: #f0ebdb; color: #0a0a0a;
-    font-family: "Noto Serif JP", serif; font-size: 14px; font-weight: 700;
-    padding: 8px 12px; border: none; border-radius: 4px;
-    min-width: 0; flex: 1 1 200px; cursor: pointer;
-    -webkit-appearance: none; appearance: none;
+    flex: 1 1 auto; min-width: 0; background: var(--card); color: var(--ink); box-shadow: var(--shadow);
+    font: 700 14px/1.2 var(--sans); padding: 12px 16px; border: 0; border-radius: 999px; cursor: pointer;
+    -webkit-appearance: none; appearance: none; text-align: center; text-align-last: center;
   }
   .nav-btn {
-    background: transparent; color: #f0ebdb; border: 1px solid #666;
-    padding: 8px 14px; border-radius: 4px; cursor: pointer;
-    font-family: "Noto Serif JP", serif; font-size: 13px;
-    min-height: 36px; min-width: 56px;
+    flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 0; cursor: pointer;
+    background: var(--card); color: var(--ink); box-shadow: var(--shadow);
   }
-  .nav-btn:hover { background: #333; }
-  .nav-btn:active { background: #555; }
+  .nav-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .nav-btn:hover { color: var(--brand); }
   .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
-  .count { font-size: 12px; color: #aaa; flex-basis: 100%; text-align: right; }
-
-  @media (max-width: 600px) {
-    .top-bar { padding: 10px 12px; gap: 8px; }
-    .brand { font-size: 16px; flex-basis: 100%; }
-    .brand small { display: none; }
-    select { flex: 1 1 auto; min-width: 0; font-size: 13px; }
-    .nav-btn { font-size: 12px; padding: 8px 10px; min-width: 48px; }
-    .count { font-size: 11px; }
-  }
-
-  .stage {
-    max-width: 1200px; margin: 0 auto; padding: 16px 12px 80px;
-  }
-  .edition-card {
-    background: var(--paper); border: 1px solid var(--line-strong);
-    box-shadow: 0 8px 32px rgba(0,0,0,.5);
-    overflow: hidden;
-  }
-  @media (max-width: 600px) {
-    .stage { padding: 12px 8px 60px; }
-  }
-
-  .edition-iframe {
-    display: block; width: 100%; height: 4000px;
-    border: none; background: #f0ebdb;
-  }
-  .empty {
-    color: #f5efe0; text-align: center; padding: 80px 20px;
-    font-size: 16px; opacity: 0.6;
-  }
-  .footer {
-    text-align: center; color: #888; font-size: 12px; margin-top: 24px;
-    padding: 16px;
-  }
-  .footer a { color: #c9bfa8; text-decoration: none; }
+  .count { flex: none; font-size: 12px; font-weight: 500; color: var(--mute); white-space: nowrap; }
+  @media (max-width: 600px) { .count { display: none; } }
+  .stage { max-width: 1200px; margin: 0 auto; padding: 0 0 60px; }
+  .edition-card { overflow: hidden; }
+  .edition-iframe { display: block; width: 100%; height: 4000px; border: none; background: var(--bg); }
+  .empty { color: var(--sub); text-align: center; padding: 80px 20px; font-size: 16px; }
+  .footer { text-align: center; color: var(--mute); font-size: 12px; margin-top: 16px; padding: 16px; }
+  .footer a { color: var(--sub); }
 </style>
 </head>
 <body>
@@ -94,9 +46,9 @@
 <div class="top-bar">
   <div class="brand">NewGo Timez<small>バックナンバー</small></div>
   <div class="selectors">
-    <button class="nav-btn" id="prevBtn">◀ 前日</button>
+    <button class="nav-btn" id="prevBtn" aria-label="前の号"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
     <select id="dateSelect"></select>
-    <button class="nav-btn" id="nextBtn">翌日 ▶</button>
+    <button class="nav-btn" id="nextBtn" aria-label="次の号"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
     <span class="count" id="countLabel"></span>
   </div>
 </div>
@@ -114,6 +66,7 @@
 // ─────────────────────────────────────────────
 const EDITIONS = [
   /* __INSERT_NEW_EDITION_HERE__ */
+  { date: "2026-12-10", headline: "アメリカFRB 0.25%利上げ決定 インフレ抑制へ 2会合ぶり利上げ（12/10）", topics: ["政治・経済", "世界の動き", "AI・テック", "スタートアップ", "薬剤師", "障がい福祉", "エンタメ", "長野県"] },
   { date: "2026-12-09", headline: "防衛費の財源 当面は増税せず見通しつける案 政府検討（12/9）", topics: ["政治・経済", "世界の動き", "AI・テック", "スタートアップ", "薬剤師", "障がい福祉", "エンタメ", "長野県"] },
   { date: "2026-12-08", headline: "金融庁、銀行以外の貸し手の参入条件を緩和へ（12/8）", topics: ["政治・経済", "世界の動き", "AI・テック", "スタートアップ", "薬剤師", "障がい福祉", "エンタメ", "長野県"] },
   { date: "2026-12-07", headline: "食料品の消費税減税法案、会期末を前に大詰め　与野党の隔たり埋まらず（12/7）", topics: ["政治・経済", "世界の動き", "AI・テック", "薬剤師", "障がい福祉", "エンタメ", "長野県"] },

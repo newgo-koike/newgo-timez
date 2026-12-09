@@ -13,9 +13,9 @@
      "seen": "2026-12-02"
     }
    ],
-   "industry": "AI支援",
-   "what": "AIエージェント等の実装・定着・育成支援",
-   "talk": "AIエージェント支援でグロース上場予定",
+   "industry": "AI導入",
+   "what": "企業向けにAIエージェント等の導入支援と育成を提供",
+   "talk": "Beyontが12月11日にグロース上場予定だそうです",
    "tags": [
     "IPO",
     "グロース",
@@ -23,8 +23,150 @@
     "中小",
     "急成長"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "homepage": "https://beyont.jp/"
+  },
+  {
+   "name": "合同会社AUTOCARE",
+   "first_seen": "2026-12-09",
+   "history": [
+    {
+     "news_date": "2026-12-09",
+     "why_now": "介護現場のAI活用格差解消のため介護専用アプリを無料公開",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000036.000057750.html",
+     "seen": "2026-12-09"
+    }
+   ],
+   "region": "福岡県北九州市",
+   "industry": "介護向けAI",
+   "what": "介護現場向けのAIミニアプリ（介護専用）を無料公開",
+   "talk": "介護専用のAIミニアプリを無料公開したAUTOCAREが注目されています",
+   "tags": [
+    "中小",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-10",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/57750"
+  },
+  {
+   "name": "株式会社GROWTH VERSE",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定",
+     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://growth-verse.ai/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "AI",
+   "what": "マーケティング向けAIエージェント等の統合AIプラットフォーム提供",
+   "talk": "GROWTH VERSEが今月グロース上場予定と聞きました",
+   "tags": [
+    "IPO",
+    "グロース",
+    "スタートアップ"
+   ],
+   "last_seen": "2026-12-10",
+   "homepage": "https://growth-verse.ai/"
+  },
+  {
+   "name": "NOTA株式会社",
+   "first_seen": "2026-12-10",
+   "history": [
+    {
+     "news_date": "2026-12-10",
+     "why_now": "東証グロースへ新規上場（2026-12-09）で注目",
+     "numbers": "上場日 2026-12-09、コード 673A、市場 グロース",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000641.000047342.html",
+     "seen": "2026-12-10"
+    }
+   ],
+   "homepage": "https://nota.com/",
+   "industry": "宿泊・住宅",
+   "what": "ホテルを基点に住宅やまちづくりへ拡張するライフスタイル事業運営",
+   "talk": "NOTAが先日グロース上場しましたね",
+   "tags": [
+    "IPO",
+    "急成長"
+   ],
+   "last_seen": "2026-12-10",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/47342"
+  },
+  {
+   "name": "株式会社クオレガ",
+   "first_seen": "2026-12-10",
+   "history": [
+    {
+     "news_date": "2026-12-10",
+     "why_now": "神戸の特定技能支援会社を完全子会社化、介護領域へ進出の発表",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000056.000041733.html",
+     "seen": "2026-12-10"
+    }
+   ],
+   "region": "東京都港区",
+   "industry": "採用DX",
+   "what": "採用DXプラットフォーム運営会社",
+   "talk": "クオレガが介護領域に進出するためM&Aしたそうです",
+   "tags": [
+    "M&A",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-10",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/41733"
+  },
+  {
+   "name": "株式会社グローバルイノベーションズ",
+   "first_seen": "2026-12-10",
+   "history": [
+    {
+     "news_date": "2026-12-10",
+     "why_now": "プラットフォーム本格提供開始の発表で業務自動化の選択肢として注目",
+     "numbers": "",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000014.000075746.html",
+     "seen": "2026-12-10"
+    }
+   ],
+   "industry": "AI支援",
+   "what": "AI開発自動支援プラットフォーム「BizBoost」の本格提供開始",
+   "talk": "BizBoostを本格提供開始した企業がAI開発を支援しています",
+   "tags": [
+    "スタートアップ",
+    "新規事業"
+   ],
+   "last_seen": "2026-12-10",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/75746"
+  },
+  {
+   "name": "株式会社インフォマティクス",
+   "first_seen": "2026-12-10",
+   "history": [
+    {
+     "news_date": "2026-12-10",
+     "why_now": "飯田市との連携で公開型GISが伸長、月間訪問者数が10倍超に増加",
+     "numbers": "月間訪問者数が10倍超",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000106.000034332.html",
+     "seen": "2026-12-10"
+    }
+   ],
+   "industry": "地域GIS",
+   "what": "飯田市の公開型GIS「いいだWebまっぷ」で出没情報を発信",
+   "talk": "飯田市の公開型GISで訪問者数が一気に増えたそうです",
+   "tags": [
+    "地域",
+    "長野"
+   ],
+   "last_seen": "2026-12-10",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/34332"
   },
   {
    "name": "株式会社Ｂｅｒｒｙ",
@@ -178,54 +320,6 @@
    ],
    "last_seen": "2026-12-09",
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/180695"
-  },
-  {
-   "name": "合同会社AUTOCARE",
-   "first_seen": "2026-12-09",
-   "history": [
-    {
-     "news_date": "2026-12-09",
-     "why_now": "介護現場のAI活用格差解消のため介護専用アプリを無料公開",
-     "numbers": "",
-     "source": "PR TIMES",
-     "source_url": "https://prtimes.jp/main/html/rd/p/000000036.000057750.html",
-     "seen": "2026-12-09"
-    }
-   ],
-   "region": "福岡県北九州市",
-   "industry": "介護",
-   "what": "介護現場向けのAIミニアプリの提供",
-   "talk": "介護現場向けの無料AIミニアプリを公開",
-   "tags": [
-    "中小",
-    "新規事業"
-   ],
-   "last_seen": "2026-12-09",
-   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/57750"
-  },
-  {
-   "name": "株式会社GROWTH VERSE",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-18",
-     "why_now": "2026-12-18にグロース市場で上場予定",
-     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://growth-verse.ai/",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "AIプラット",
-   "what": "マーケティングAIエージェント『AIMSTAR』等の統合AIプラットフォーム提供",
-   "talk": "GROWTH VERSE、AIで事業成長支援",
-   "tags": [
-    "IPO",
-    "グロース",
-    "スタートアップ"
-   ],
-   "last_seen": "2026-12-08",
-   "homepage": "https://growth-verse.ai/"
   },
   {
    "name": "スマートニュース（株）",
@@ -620,5 +714,5 @@
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/52784"
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }

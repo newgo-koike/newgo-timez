@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "id": "https://www.pref.nagano.lg.jp/eigyo/r8nisinihon.html",
+   "url": "https://www.pref.nagano.lg.jp/eigyo/r8nisinihon.html",
+   "title": "令和8年度西日本における県産品販路開拓・販売促進事業 企画運営業務",
+   "posted": "2026-12-09",
+   "org": "長野県 産業労働部 営業局",
+   "kind": "公募型プロポーザル",
+   "fit": "対象外",
+   "status": "受付中",
+   "summary": "西日本での県産品販路開拓・販売促進の企画運営",
+   "reason": "販路開拓・プロモーションの企画運営業務で大規模のため",
+   "deadline": "2026-12-16",
+   "requirement": "",
+   "first_seen": "2026-12-10",
+   "listed": true
+  },
+  {
+   "id": "https://www.nagano-reha.pref.nagano.lg.jp/info/5816",
+   "url": "https://www.nagano-reha.pref.nagano.lg.jp/info/5816",
+   "title": "総合リハビリテーションセンター給食業務委託（再公告）",
+   "posted": "2026-12-09",
+   "org": "長野県 健康福祉部 障がい者支援課 長野県立総合リハビリテーションセンター",
+   "kind": "公募型プロポーザル",
+   "fit": "はなひらく",
+   "status": "不明",
+   "summary": "総合リハビリセンターの給食業務委託",
+   "reason": "給食委託は弁当・給食提供業務に該当するため",
+   "deadline": "",
+   "requirement": "",
+   "first_seen": "2026-12-10",
+   "listed": true
+  },
+  {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/tokubetsu-shien/tokubetsushien/nyusatsu/ippan.html",
    "url": "https://www.pref.nagano.lg.jp/kyoiku/tokubetsu-shien/tokubetsushien/nyusatsu/ippan.html",
    "title": "長野県特別支援学校給食等調理業務委託",
@@ -7009,6 +7041,6 @@
    "listed": true
   }
  ],
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "errors": []
 }

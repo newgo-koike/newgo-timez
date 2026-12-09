@@ -1,16 +1,6 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "upcoming": [
-  {
-   "listing_date": "2026-12-09",
-   "approval_date": "2026-11-06",
-   "name": "ＮＯＴＡ（株）",
-   "code": "673A",
-   "homepage": "https://nota.com/",
-   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kfqd-att/12NOTA-Outlinet.pdf",
-   "market": "グロース",
-   "description": "Think beyond.あたりまえの、その先へ。人生をもっとワクワクするものに。NOT A HOTELは、その思いから始まりました。「NOT」は、否定ではなく進化。その発想を、ホテルから、住宅、移動、街づくりへと広げていきます。もっと自由に。もっと楽しく。もっと美しく。"
-  },
   {
    "listing_date": "2026-12-11",
    "approval_date": "2026-11-10",
@@ -40,16 +30,6 @@
    "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002ksny-att/12FOLIOHoldings-Outline.pdf",
    "market": "グロース",
    "description": "株式会社FOLIOホールディングスの公式サイトです。株式会社FOLIO、AlpacaTech株式会社を擁する持株会社として、グループシナジーのもと革新的な金融ソリューションを提供します。"
-  },
-  {
-   "listing_date": "2026-12-18",
-   "approval_date": "2026-11-13",
-   "name": "（株）Ｂｅｒｒｙ",
-   "code": "681A",
-   "homepage": "https://www.berryinc.co.jp",
-   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kx8f-att/12Berry-Outline.pdf",
-   "market": "グロース",
-   "description": "株式会社Berryは3Dプリントと3Dデータ解析技術を用いて、赤ちゃんの頭蓋形状矯正ヘルメット等を製造販売。AI活用の診断アプリや治療プラットフォームも展開。テクノロジーで医療格差を解消し、必要な時に誰もが最適な治療を受けられる社会を目指す急成長中の医療機器ベンチャー企業。"
   },
   {
    "listing_date": "2026-12-18",
@@ -93,6 +73,16 @@
   }
  ],
  "recent": [
+  {
+   "listing_date": "2026-12-09",
+   "approval_date": "2026-11-06",
+   "name": "ＮＯＴＡ（株）",
+   "code": "673A",
+   "homepage": "https://nota.com/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kfqd-att/12NOTA-Outlinet.pdf",
+   "market": "グロース",
+   "description": "Think beyond.あたりまえの、その先へ。人生をもっとワクワクするものに。NOT A HOTELは、その思いから始まりました。「NOT」は、否定ではなく進化。その発想を、ホテルから、住宅、移動、街づくりへと広げていきます。もっと自由に。もっと楽しく。もっと美しく。"
+  },
   {
    "listing_date": "2026-12-03",
    "approval_date": "2026-10-29",
