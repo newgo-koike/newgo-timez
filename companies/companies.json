@@ -13,9 +13,9 @@
      "seen": "2026-12-02"
     }
    ],
-   "industry": "AI導入",
-   "what": "企業向けにAIエージェント等の導入支援と育成を提供",
-   "talk": "Beyontが12月11日にグロース上場予定だそうです",
+   "industry": "AI導入支援",
+   "what": "AIエージェントの実装・定着・育成支援",
+   "talk": "Ｂｅｙｏｎｔのグロース上場",
    "tags": [
     "IPO",
     "グロース",
@@ -23,8 +23,169 @@
     "中小",
     "急成長"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "homepage": "https://beyont.jp/"
+  },
+  {
+   "name": "株式会社GROWTH VERSE",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "news_date": "2026-12-18",
+     "why_now": "2026-12-18にグロース市場で上場予定",
+     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://growth-verse.ai/",
+     "seen": "2026-12-02"
+    }
+   ],
+   "industry": "AIプラットフォーム",
+   "what": "マーケティング向けAIエージェント等の開発・提供",
+   "talk": "GROWTH VERSEの上場予定",
+   "tags": [
+    "IPO",
+    "グロース",
+    "スタートアップ"
+   ],
+   "last_seen": "2026-12-11",
+   "homepage": "https://growth-verse.ai/"
+  },
+  {
+   "name": "スマートニュース（株）",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "news_date": "2026-12-15",
+     "why_now": "グロース上場予定（上場日 2026-12-15）で話題",
+     "numbers": "上場日 2026-12-15、コード 676A、市場 グロース",
+     "source": "JPX 新規上場",
+     "source_url": "https://about.smartnews.com/ja/",
+     "seen": "2026-12-03"
+    }
+   ],
+   "homepage": "https://about.smartnews.com/ja/",
+   "talk": "スマートニュースのグロース上場予定",
+   "tags": [
+    "IPO",
+    "グロース",
+    "急成長"
+   ],
+   "last_seen": "2026-12-11",
+   "industry": "ニュースアプリ",
+   "what": "ニュース配信アプリの企画・運営"
+  },
+  {
+   "name": "Exa",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "news_date": "2026-12-10",
+     "why_now": "シリーズDで5億ドルを調達、評価額70億ドルで注目",
+     "numbers": "調達額 5億ドル、評価額 70億ドル",
+     "source": "TheBridge",
+     "source_url": "https://thebridge.jp/2026/12/exa-series-d",
+     "seen": "2026-12-11"
+    }
+   ],
+   "industry": "AI検索",
+   "what": "AIエージェント向けの検索エンジンの開発",
+   "talk": "ExaのシリーズD 5億ドル調達",
+   "tags": [
+    "スタートアップ",
+    "急成長",
+    "資金調達"
+   ],
+   "last_seen": "2026-12-11"
+  },
+  {
+   "name": "Brain Co.",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "news_date": "2026-12-10",
+     "why_now": "シリーズBで1.5億ドルを調達し注目",
+     "numbers": "シリーズB 調達額 1.5億ドル",
+     "source": "TheBridge",
+     "source_url": "https://thebridge.jp/2026/12/brain-co-series-b",
+     "seen": "2026-12-11"
+    }
+   ],
+   "industry": "業務AI",
+   "what": "保険会社や行政向けに業務用AIエージェントを導入支援",
+   "talk": "Brain Co.のシリーズB 1.5億ドル調達",
+   "tags": [
+    "急成長",
+    "資金調達"
+   ],
+   "last_seen": "2026-12-11"
+  },
+  {
+   "name": "Hercules",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "news_date": "2026-12-10",
+     "why_now": "シリーズAで4,100万ドルを調達し話題",
+     "numbers": "シリーズA 調達額 4,100万ドル",
+     "source": "TheBridge",
+     "source_url": "https://thebridge.jp/2026/12/hercules-series-a",
+     "seen": "2026-12-11"
+    }
+   ],
+   "industry": "AI開発",
+   "what": "AIと対話して業務向けソフトを生成・運用するサービス",
+   "talk": "HerculesのシリーズA 4,100万ドル調達",
+   "tags": [
+    "スタートアップ",
+    "資金調達"
+   ],
+   "last_seen": "2026-12-11"
+  },
+  {
+   "name": "株式会社ウェルネス",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "news_date": "2026-12-11",
+     "why_now": "シリーズBファーストクローズで約8.5億円を調達",
+     "numbers": "調達額 約8.5億円",
+     "source": "PR TIMES",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000076.000049636.html",
+     "seen": "2026-12-11"
+    }
+   ],
+   "industry": "ヘルスケア",
+   "what": "パーソナルドクター事業の運営",
+   "talk": "ウェルネスのシリーズB 約8.5億円調達",
+   "tags": [
+    "中小",
+    "資金調達"
+   ],
+   "last_seen": "2026-12-11",
+   "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/49636"
+  },
+  {
+   "name": "麺屋きた澤",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "news_date": "2026-12-10",
+     "why_now": "安曇野インターチェンジ近くに11月18日オープン",
+     "numbers": "オープン日 2026-11-18",
+     "source": "松本経済新聞",
+     "source_url": "https://matsumoto.keizai.biz/headline/4637/",
+     "seen": "2026-12-11"
+    }
+   ],
+   "region": "長野県安曇野市",
+   "industry": "飲食店",
+   "what": "みそラーメン専門店",
+   "talk": "安曇野の新みそラーメン店",
+   "tags": [
+    "地域",
+    "長野"
+   ],
+   "last_seen": "2026-12-11"
   },
   {
    "name": "合同会社AUTOCARE",
@@ -49,30 +210,6 @@
    ],
    "last_seen": "2026-12-10",
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/57750"
-  },
-  {
-   "name": "株式会社GROWTH VERSE",
-   "first_seen": "2026-12-02",
-   "history": [
-    {
-     "news_date": "2026-12-18",
-     "why_now": "2026-12-18にグロース市場で上場予定",
-     "numbers": "上場日:2026-12-18、コード:710A、市場:グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://growth-verse.ai/",
-     "seen": "2026-12-02"
-    }
-   ],
-   "industry": "AI",
-   "what": "マーケティング向けAIエージェント等の統合AIプラットフォーム提供",
-   "talk": "GROWTH VERSEが今月グロース上場予定と聞きました",
-   "tags": [
-    "IPO",
-    "グロース",
-    "スタートアップ"
-   ],
-   "last_seen": "2026-12-10",
-   "homepage": "https://growth-verse.ai/"
   },
   {
    "name": "NOTA株式会社",
@@ -320,30 +457,6 @@
    ],
    "last_seen": "2026-12-09",
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/180695"
-  },
-  {
-   "name": "スマートニュース（株）",
-   "first_seen": "2026-12-03",
-   "history": [
-    {
-     "news_date": "2026-12-15",
-     "why_now": "グロース上場予定（上場日 2026-12-15）で話題",
-     "numbers": "上場日 2026-12-15、コード 676A、市場 グロース",
-     "source": "JPX 新規上場",
-     "source_url": "https://about.smartnews.com/ja/",
-     "seen": "2026-12-03"
-    }
-   ],
-   "homepage": "https://about.smartnews.com/ja/",
-   "talk": "SmartNewsが12/15グロース上場予定",
-   "tags": [
-    "IPO",
-    "グロース",
-    "急成長"
-   ],
-   "last_seen": "2026-12-08",
-   "industry": "ニュース配信",
-   "what": "ニュースアプリ『SmartNews』等の情報配信サービス提供"
   },
   {
    "name": "株式会社KakuKaku",
@@ -714,5 +827,5 @@
    "prtimes": "https://prtimes.jp/main/html/searchrlp/company_id/52784"
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
