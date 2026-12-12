@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>NewGo Timez 週間まとめ号 ― 2026年12月12日（土）</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  /* v10 (2026-12-09): 紙の新聞の再現をやめ、ニュースアプリの型にした。
+     3 面のタブ・朝のまとめ・記事カード・「なぜ大事か」。v8/v9 は 14 画面の縦流しで読み切れなかった。
+     同日、小池さんの好み（明るい配色・ライト基調）に合わせて全面刷新: 端末がダークでも既定は明るい面。
+     色と大きさはここの変数だけで管理し、企業・事業所・入札・物件ページ（watch.css）と同じ値を使う */
+  :root {
+    --bg: #f4f6f9; --card: #ffffff; --ink: #121826; --ink-2: #4a5464; --mute: #8992a3; --line: #e6e9ef;
+    --brand: #e5484d; --brand-2: #f76b15; --brand-soft: #fdecec;
+    --up: #0e9f6e; --down: #e5484d;
+    --shadow: 0 1px 2px rgba(18,24,38,.04), 0 8px 24px rgba(18,24,38,.06);
+    --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+    --display: "Playfair Display", "Times New Roman", serif;
+    --fs-body: 15.5px; --fs-sub: 14px; --fs-meta: 12px; --fs-h: 18px;
+    --max: 1040px; --gutter: 32px; --radius: 16px;
+    color-scheme: light;
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1218; --card: #191d26; --ink: #eef1f6; --ink-2: #b9c0cc; --mute: #7f8898; --line: #2a303c;
+    --brand: #ff6b6f; --brand-2: #ff8f4d; --brand-soft: #33191b; --up: #4fd1a1; --down: #ff7a7e;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    color-scheme: dark;
+  }
+  @media (max-width: 767px) { :root { --fs-body: 16px; --fs-sub: 14.5px; --fs-meta: 12.5px; --fs-h: 18.5px; --gutter: 16px; } }
+
+  /* 欄ごとの色。札・欄見出しのアイコン・カードの上端で同じ色を使い、色だけで欄が分かるようにする */
+  .t-green { --c: #0e9f6e; } .t-blue { --c: #2563eb; } .t-teal { --c: #0d9488; } .t-violet { --c: #7c3aed; }
+  .t-orange { --c: #ea580c; } .t-indigo { --c: #4f46e5; } .t-sky { --c: #0284c7; } .t-pink { --c: #db2777; }
+  .t-amber { --c: #b45309; } .t-gray { --c: #64748b; } .t-red { --c: #e5484d; }
+  :root[data-theme="dark"] .t-green { --c: #4fd1a1; } :root[data-theme="dark"] .t-blue { --c: #7aa5ff; }
+  :root[data-theme="dark"] .t-teal { --c: #4cc9bd; } :root[data-theme="dark"] .t-violet { --c: #b197fc; }
+  :root[data-theme="dark"] .t-orange { --c: #ff9a5c; } :root[data-theme="dark"] .t-indigo { --c: #9aa2ff; }
+  :root[data-theme="dark"] .t-sky { --c: #5cc4f5; } :root[data-theme="dark"] .t-pink { --c: #f783ba; }
+  :root[data-theme="dark"] .t-amber { --c: #f0b25c; } :root[data-theme="dark"] .t-gray { --c: #a3adbd; }
+  :root[data-theme="dark"] .t-red { --c: #ff6b6f; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--sans); background: var(--bg); color: var(--ink);
+    font-size: var(--fs-body); line-height: 1.8; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  svg.i { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .in { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+
+  /* ── 題字 ── */
+  .top { padding: 20px 0 6px; }
+  .top .in { display: flex; align-items: center; gap: 10px; }
+  .logo { font-family: var(--display); font-weight: 900; font-size: 30px; line-height: 1; letter-spacing: -0.02em; }
+  .logo em { font-style: italic; background: linear-gradient(100deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 4px; }
+  .top-date { margin-left: auto; display: flex; align-items: baseline; gap: 8px; background: var(--card); box-shadow: var(--shadow); border-radius: 999px; padding: 7px 14px; font-size: var(--fs-meta); color: var(--mute); line-height: 1.2; white-space: nowrap; }
+  .top-date b { font-size: 15px; font-weight: 700; color: var(--ink); }
+  .theme-btn { width: 36px; height: 36px; display: grid; place-items: center; font-size: 17px; color: var(--ink-2); background: var(--card); box-shadow: var(--shadow); border: 0; border-radius: 50%; cursor: pointer; }
+  .theme-btn .moon, :root[data-theme="dark"] .theme-btn .sun { display: none; }
+  :root[data-theme="dark"] .theme-btn .moon { display: block; }
+  .intro { padding: 12px 0 16px; font-size: var(--fs-body); font-weight: 500; line-height: 1.8; color: var(--ink-2); }
+
+  /* ── 3 面のタブ（切り替えスイッチ型） ── */
+  .tabs { position: sticky; top: 0; z-index: 20; padding: 8px 0; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .tabs .in > div { display: flex; gap: 4px; background: color-mix(in srgb, var(--ink) 7%, transparent); border-radius: 999px; padding: 4px; }
+  .tab { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; font: 700 15px/1 var(--sans); color: var(--ink-2); background: transparent; border: 0; border-radius: 999px; padding: 11px 6px; cursor: pointer; white-space: nowrap; }
+  .tab svg { font-size: 16px; }
+  .tab span { font-size: 11px; font-weight: 700; color: var(--mute); }
+  .tab[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: var(--shadow); }
+  .tab[aria-selected="true"] svg, .tab[aria-selected="true"] span { color: var(--brand); }
+  /* ビューアーの中では上に共通タブが被さるので、そのぶん下げて止める */
+  .framed #tabsTop { scroll-margin-top: 56px; }
+  .js .panel[hidden] { display: none; }
+  .panel { padding: 14px 0 8px; }
+
+  /* ── 欄見出し・カード共通 ── */
+  .sec { margin-bottom: 32px; --c: var(--brand); }
+  .sec-h { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 900; letter-spacing: 0.02em; margin-bottom: 12px; }
+  .sec-ico { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; font-size: 16px; color: #fff; background: var(--c); }
+  :root[data-theme="dark"] .sec-ico { color: #10131a; }
+  .sec-t { white-space: nowrap; }
+  .sec-h small { font-size: var(--fs-meta); font-weight: 500; color: var(--mute); letter-spacing: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px 16px; scroll-margin-top: 110px; border-top: 3px solid var(--c, var(--line)); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: var(--fs-meta); color: var(--mute); margin-bottom: 8px; }
+  .chip { display: inline-block; color: var(--c, var(--brand)); background: color-mix(in srgb, var(--c, var(--brand)) 12%, transparent); font-weight: 700; font-size: 11.5px; line-height: 1; padding: 5px 9px; border-radius: 999px; white-space: nowrap; }
+  .card h3 { font-size: var(--fs-h); font-weight: 700; line-height: 1.5; margin-bottom: 8px; }
+  .card .lead { font-weight: 500; }
+  .card .body { color: var(--ink-2); margin-top: 4px; }
+  .why { margin-top: 12px; padding: 10px 14px; border-radius: 12px; font-size: var(--fs-sub); line-height: 1.7; background: color-mix(in srgb, var(--c, var(--brand)) 8%, transparent); border-left: 3px solid var(--c, var(--brand)); }
+  .why b { display: flex; align-items: center; gap: 5px; font-size: 11.5px; letter-spacing: 0.06em; color: var(--c, var(--brand)); }
+  .src { display: inline-flex; align-items: center; gap: 4px; margin-top: 12px; font-size: var(--fs-meta); font-weight: 700; color: var(--ink-2); background: color-mix(in srgb, var(--ink) 6%, transparent); border-radius: 999px; padding: 7px 12px; line-height: 1; }
+  .src:hover { color: var(--brand); }
+
+  /* ── マーケット（横に流す） ── */
+  .market { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 calc(var(--gutter) * -1) 24px; padding: 4px var(--gutter) 10px; }
+  .market::-webkit-scrollbar { display: none; }
+  .mk { flex: 0 0 auto; min-width: 124px; background: var(--card); border-radius: 14px; box-shadow: var(--shadow); padding: 10px 14px; }
+  .mk-label { font-size: 11px; font-weight: 700; color: var(--mute); }
+  .mk-val { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.4; }
+  .mk-chg { font-size: 11.5px; font-weight: 500; color: var(--mute); font-variant-numeric: tabular-nums; }
+  .mk-chg.up { color: var(--up); } .mk-chg.down { color: var(--down); }
+
+  /* ── 朝のまとめ ── */
+  .hero { position: relative; overflow: hidden; background: var(--card); border-radius: 20px; box-shadow: var(--shadow); padding: 26px 26px 20px; margin-bottom: 12px; }
+  .hero::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, var(--brand), var(--brand-2)); }
+  .hero-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; color: #fff; background: linear-gradient(100deg, var(--brand), var(--brand-2)); border-radius: 999px; padding: 6px 11px; line-height: 1; margin-right: 2px; }
+  .hero h2 { font-size: clamp(25px, 3.6vw, 36px); font-weight: 900; line-height: 1.4; margin-bottom: 12px; text-wrap: balance; }
+  .hero .body p { margin-bottom: 10px; }
+  .hero .body p:first-child { font-weight: 500; }
+  .hero .body p + p { color: var(--ink-2); }
+  .brief { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  .brief a { display: grid; grid-template-columns: 32px 1fr 16px; gap: 2px 12px; align-items: start; padding: 15px 18px; border-top: 1px solid var(--line); }
+  .brief a:first-child { border-top: 0; }
+  .brief a:hover .brief-t { color: var(--brand); }
+  .brief-n { grid-row: 1 / 3; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 14px; font-weight: 900; color: var(--c); background: color-mix(in srgb, var(--c) 13%, transparent); }
+  .brief-t { font-weight: 700; line-height: 1.5; }
+  .brief-s { grid-column: 2; font-size: var(--fs-sub); color: var(--ink-2); line-height: 1.6; }
+  .brief-s i { font-style: normal; font-weight: 700; color: var(--c); font-size: var(--fs-meta); margin-right: 6px; }
+  .brief-go { grid-row: 1 / 3; grid-column: 3; align-self: center; color: var(--mute); font-size: 16px; }
+
+  /* ── 話のネタ ── */
+  .talk { display: grid; gap: 10px; }
+  .talk-item { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 18px; }
+  .talk-n { grid-row: 1 / 4; font-family: var(--display); font-weight: 900; font-style: italic; font-size: 34px; line-height: 1; background: linear-gradient(160deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 3px; }
+  .talk-topic { font-size: var(--fs-h); font-weight: 700; line-height: 1.55; }
+  .talk-use { justify-self: start; display: inline-flex; align-items: center; gap: 5px; font-size: var(--fs-meta); font-weight: 700; color: var(--brand); background: var(--brand-soft); border-radius: 999px; padding: 5px 11px; line-height: 1.3; }
+  .talk-ref { font-size: var(--fs-meta); color: var(--mute); line-height: 1.6; }
+
+  /* ── 今日の数字・予定 ── */
+  .number { background: linear-gradient(120deg, var(--brand), var(--brand-2)); color: #fff; border-radius: 20px; box-shadow: var(--shadow); padding: 24px 26px; display: grid; grid-template-columns: auto 1fr; gap: 6px 26px; align-items: center; }
+  .number-val { font-family: var(--display); font-weight: 900; font-size: clamp(46px, 9vw, 76px); line-height: 1.05; letter-spacing: -0.03em; }
+  .number-cap { font-size: var(--fs-sub); font-weight: 700; line-height: 1.5; margin-bottom: 4px; }
+  .number-body { font-size: var(--fs-sub); line-height: 1.7; opacity: .92; }
+  .cal { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  .cal-item { display: grid; grid-template-columns: 62px 1fr; gap: 0 14px; padding: 13px 18px; border-top: 1px solid var(--line); align-items: start; }
+  .cal-item:first-child { border-top: 0; }
+  .cal-date { grid-row: 1 / 3; text-align: center; font-size: 12px; font-weight: 700; color: var(--brand); background: var(--brand-soft); border-radius: 10px; padding: 7px 4px; line-height: 1.35; }
+  .cal-event { font-weight: 700; line-height: 1.6; }
+  .cal-note { grid-column: 2; font-size: var(--fs-sub); color: var(--ink-2); }
+
+  /* ── 見出しだけの一覧（ざっと・発表・話題） ── */
+  .list { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; }
+  .row { display: grid; grid-template-columns: 66px 1fr; gap: 3px 12px; align-items: start; align-content: start; padding: 14px 18px; border-top: 1px solid var(--line); }
+  .row:hover .row-t { color: var(--brand); }
+  .row .chip { text-align: center; margin-top: 3px; padding: 6px 2px; }
+  .row-t { font-weight: 700; line-height: 1.5; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .row-s { grid-column: 2; font-size: var(--fs-sub); color: var(--ink-2); line-height: 1.6; }
+  .row-m { grid-column: 2; font-size: var(--fs-meta); color: var(--mute); }
+  .note { font-size: var(--fs-meta); color: var(--mute); margin-top: 10px; line-height: 1.7; }
+
+  /* ── 人物 ── */
+  .person-q { font-size: var(--fs-h); font-weight: 700; line-height: 1.6; color: var(--c); margin-bottom: 8px; }
+
+  /* ── 面の終わり・用語・奥付 ── */
+  .next { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin: 4px 0 28px; padding: 16px; font: 700 15px/1.3 var(--sans); cursor: pointer; color: #fff; background: var(--ink); border: 0; border-radius: 999px; box-shadow: var(--shadow); }
+  :root[data-theme="dark"] .next { color: #10131a; }
+  .next svg { font-size: 17px; }
+  .gloss { margin-bottom: 18px; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 4px 18px; }
+  .gloss summary { cursor: pointer; font-size: var(--fs-sub); font-weight: 700; color: var(--ink-2); padding: 12px 0; }
+  .gloss dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: var(--fs-sub); line-height: 1.7; padding: 2px 0 14px; }
+  .gloss dt { font-weight: 700; color: var(--brand); }
+  .gloss dd { color: var(--ink-2); }
+  .colophon { padding: 16px 0 44px; font-size: var(--fs-meta); color: var(--mute); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+
+  @media (max-width: 767px) {
+    .logo { font-size: 25px; }
+    .top-date span { display: none; }
+    .cards, .list { grid-template-columns: 1fr; }
+    .card { padding: 16px 16px 14px; }
+    .hero { padding: 22px 18px 16px; }
+    .brief a { padding: 14px 14px; gap: 2px 10px; }
+    .number { grid-template-columns: 1fr; padding: 20px 20px 18px; }
+    .row { padding: 13px 14px; grid-template-columns: 62px 1fr; gap: 3px 10px; }
+    .row:first-child { border-top: 0; }
+  }
+  @media (min-width: 768px) {
+    .row:nth-child(-n+2) { border-top: 0; }
+    .row:nth-child(odd) { border-right: 1px solid var(--line); }
+    .talk { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <h1 class="logo">NewGo <em>Timez</em></h1>
+    <div class="top-date"><b>12/12（土）</b><span>週間まとめ号</span></div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="明るい画面と暗い画面を切り替える"><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+  </div>
+</header>
+<div class="in"><p class="intro">消費税減税法案は会期末の大詰めまで揺れ続け、FRBは0.25%の利上げに踏み切った。不正アクセスによる情報漏えいは、一週間を通じて数字が積み上がった。</p></div>
+
+<main class="in">
+<section class="sec"><h2 class="sec-h"><span class="sec-t">今週の一面トップ</span><small>12/7〜12/11</small></h2><div class="brief"><a href="https://news.web.nhk/newsweb/na/nd-20261207de87403" target="_blank" rel="noopener"><span class="brief-n">月</span><span class="brief-t">食料品の消費税減税法案、会期末を前に大詰め　与野党の隔たり埋まらず</span><span class="brief-s">国会の会期末は12日に迫る。与党側は食料品の消費税減税関連法案の成立に全力を挙げ、引き続き野党に賛同を呼びかける方針…</span></a><a href="https://news.web.nhk/newsweb/na/nd-20261207de88062" target="_blank" rel="noopener"><span class="brief-n">火</span><span class="brief-t">金融庁、銀行以外の貸し手の参入条件を緩和へ</span><span class="brief-s">金融庁は、成長分野への設備投資など企業の資金需要に対応するため、投資ファンドなど銀行以外の貸し手の貸金業参入条件を緩…</span></a><a href="https://news.web.nhk/newsweb/na/nd-20261208de88698" target="_blank" rel="noopener"><span class="brief-n">水</span><span class="brief-t">防衛費の財源 当面は増税せず見通しつける案 政府検討</span><span class="brief-s">来年度からの防衛費の財源をめぐり、政府内では当面は増税を行わず、税収の増加分や歳入・歳出改革で見通しをつける案が示さ…</span></a><a href="https://news.web.nhk/newsweb/na/nd-20261209de89307" target="_blank" rel="noopener"><span class="brief-n">木</span><span class="brief-t">アメリカFRB 0.25%利上げ決定 インフレ抑制へ 2会合ぶり利上げ</span><span class="brief-s">アメリカのFRB＝連邦準備制度理事会は金融政策を決める会合を開き、0.25％の利上げを決定したと発表した。参加者の見…</span></a><a href="https://news.web.nhk/newsweb/na/nd-20261211de89911" target="_blank" rel="noopener"><span class="brief-n">金</span><span class="brief-t">消費税減税法案の採決でぎりぎりの調整　与党は会期延長検討も</span><span class="brief-s">国会は会期末を12日に控え、食料品の消費税減税関連法案の扱いを巡る駆け引きが続いている。与党側は11日に参議院の特別…</span></a></div></section><section class="sec"><h2 class="sec-h"><span class="sec-t">今週の話のネタ</span><small>12/10・12/11号より</small></h2><div class="talk"><div class="talk-item"><span class="talk-n">01</span><span class="talk-topic">米FRBが0.25%の利上げを決め、来年も追加利上げを見込む見通しである</span><span class="talk-use">保険や融資相談の切り口に</span></div><div class="talk-item"><span class="talk-n">02</span><span class="talk-topic">三井住友信託銀行が住宅ローンの「5年ルール」などを来年6月以降の新融資で廃止すると発表した</span><span class="talk-use">住宅ローン相談の話題に</span></div><div class="talk-item"><span class="talk-n">03</span><span class="talk-topic">与党は11日に食料品の消費税減税関連法案の採決を目指している</span><span class="talk-use">保険や中小企業の経営者と</span></div><div class="talk-item"><span class="talk-n">04</span><span class="talk-topic">米株は一時1000ドル超の下落を記録した場面があった</span><span class="talk-use">資産運用や保険の相談で</span></div></div></section><section class="sec"><h2 class="sec-h"><span class="sec-t">今週の数字</span><small>毎日の「今日の数字」</small></h2><div class="cards"><article class="card"><div class="meta"><span class="chip">12/7</span></div><h3>5億8000万件</h3><p class="body">2026年に不正アクセスで漏えいした可能性のある個人情報（11月末まで・のべ）</p></article><article class="card"><div class="meta"><span class="chip">12/8</span></div><h3>3,400万人</h3><p class="body">支援金の想定対象者数</p></article><article class="card"><div class="meta"><span class="chip">12/9</span></div><h3>1億4,000万件超</h3><p class="body">11月の不正アクセス件数</p></article><article class="card"><div class="meta"><span class="chip">12/10</span></div><h3>531万件</h3><p class="body">WOWOWなどで顧客情報531万件余の漏えい可能性</p></article><article class="card"><div class="meta"><span class="chip">12/11</span></div><h3>260万件</h3><p class="body">学研 子会社のポータルに対する不正アクセスで漏えいのべ約260万件</p></article></div></section><section class="sec"><h2 class="sec-h"><span class="sec-t">来週のカレンダー</span><small>12/17以降の予定</small></h2><div class="cal"><div class="cal-item"><div class="cal-date">12/17（木）</div><div class="cal-event">『STRANGER THAN HEAVEN』特別番組配信</div><div class="cal-note">ゲーム関連の特別番組（SEGA発表）</div></div><div class="cal-item"><div class="cal-date">12/29（火）</div><div class="cal-event">新幹線 年末年始の下り予約ピーク日</div><div class="cal-note">JR各社の予約で下りのピークが12/29と発表</div></div><div class="cal-item"><div class="cal-date">2/2（火）</div><div class="cal-event">生坂村長選 告示（長野）</div><div class="cal-note">投開票は2/7予定。現職が立候補を表明</div></div><div class="cal-item"><div class="cal-date">2/7（日）</div><div class="cal-event">生坂村長選 投開票（長野）</div><div class="cal-note">村長選の投票日</div></div></div></section>
+<footer class="colophon">
+  <span>NewGo Timez 週間まとめ号</span>
+  <span>2026-12-12</span>
+  <span>編集発行 NewGo Editorial</span>
+</footer>
+
+</main>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  try { if (window.frameElement) root.classList.add('framed'); } catch (e) {}
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  /* 昼夜: 既定は明るい面（小池さんの好み）。端末のダーク設定には従わず、ボタンで選んだときだけ暗くする */
+  var btn = document.getElementById('themeBtn');
+  if (load('newgo-theme') === 'dark') root.setAttribute('data-theme', 'dark');
+  btn.addEventListener('click', function () {
+    var dark = root.getAttribute('data-theme') !== 'dark';
+    if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+    store('newgo-theme', dark ? 'dark' : 'light');
+  });
+
+  /* ビューアーは紙面を全高の枠に入れているので、面を切り替えて高さが変わったら枠も合わせる */
+  function fitFrame() {
+    /* いったん潰してから測る。枠が中身より高いままだと scrollHeight が枠の高さを返し、下に空白が残る */
+    try {
+      var f = window.frameElement;
+      if (f) { f.style.height = '0px'; f.style.height = document.documentElement.scrollHeight + 'px'; }
+    } catch (e) {}
+  }
+
+  window.addEventListener('load', fitFrame);
+})();
+</script>
+</body>
+</html>
