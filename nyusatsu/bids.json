@@ -78,7 +78,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-c.ed.jp/tobun/information.html",
@@ -7041,6 +7041,6 @@
    "listed": true
   }
  ],
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "errors": []
 }

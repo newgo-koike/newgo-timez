@@ -1,16 +1,6 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "upcoming": [
-  {
-   "listing_date": "2026-12-11",
-   "approval_date": "2026-11-10",
-   "name": "（株）Ｂｅｙｏｎｔ",
-   "code": "674A",
-   "homepage": "https://beyont.jp/",
-   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kmcu-att/12Beyont-Outline.pdf",
-   "market": "グロース",
-   "description": "AIエージェントをはじめとする先端技術の「実装」、組織に根付かせる「定着」、そしてそれを使いこなす「育成」を通じて、企業の変革を実現するソリューションカンパニーです。支援実績は約1,100社。GXや量子といった次世代領域にも取り組んでいます。"
-  },
   {
    "listing_date": "2026-12-15",
    "approval_date": "2026-11-12",
@@ -73,6 +63,16 @@
   }
  ],
  "recent": [
+  {
+   "listing_date": "2026-12-11",
+   "approval_date": "2026-11-10",
+   "name": "（株）Ｂｅｙｏｎｔ",
+   "code": "674A",
+   "homepage": "https://beyont.jp/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kmcu-att/12Beyont-Outline.pdf",
+   "market": "グロース",
+   "description": "AIエージェントをはじめとする先端技術の「実装」、組織に根付かせる「定着」、そしてそれを使いこなす「育成」を通じて、企業の変革を実現するソリューションカンパニーです。支援実績は約1,100社。GXや量子といった次世代領域にも取り組んでいます。"
+  },
   {
    "listing_date": "2026-12-09",
    "approval_date": "2026-11-06",
