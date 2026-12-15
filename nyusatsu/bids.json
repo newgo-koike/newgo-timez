@@ -7041,6 +7041,8 @@
    "listed": true
   }
  ],
- "updated": "2026-12-14",
- "errors": []
+ "updated": "2026-12-15",
+ "errors": [
+  "塩尻市: The read operation timed out"
+ ]
 }

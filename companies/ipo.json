@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "upcoming": [
   {
    "listing_date": "2026-12-15",
@@ -49,7 +49,7 @@
    "homepage": "https://growth-verse.ai/",
    "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002pyv2-att/12GROWTHVERSE-Outline.pdf",
    "market": "グロース",
-   "description": "GROWTH VERSE（グロースヴァース）は「BUILDING AI to maximize Business Growth」をミッションに掲げ、マーケティング AI Agent「AIMSTAR(エイムスター)」などを提供する統合AIプラットフォームカンパニーです。"
+   "description": ""
   },
   {
    "listing_date": "2026-12-22",
@@ -121,7 +121,7 @@
    "homepage": "https://www.hijojo-partners.com/",
    "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002hi8x-att/11HiJoJoPartners-Outline.pdf",
    "market": "グロース",
-   "description": "ユニコーン企業に投資するファンドのオンライン販売｜国内外のスタートアップ企業に投資するファンドの対面販売｜スタートアップ投資のデューデリジェンス支援"
+   "description": ""
   },
   {
    "listing_date": "2026-11-10",
@@ -172,16 +172,6 @@
    "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002621i-att/10toggleholdings-Outline.pdf",
    "market": "グロース",
    "description": "トグルホールディングス（toggle holdings）は、「つくる、かえる、かわる」というパーパスのもと、「不動産・建築・金融を、ひとつのデジタル インフラにする」というミッションのもと、まちづくりのための 調整をわずか1日で完遂できる社会を実現していきます。"
-  },
-  {
-   "listing_date": "2026-10-15",
-   "approval_date": "2026-09-08",
-   "name": "（株）ルクレ",
-   "code": "648A",
-   "homepage": "https://lecre.jp/",
-   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000001xw9e-att/10LECRE-Outline.pdf",
-   "market": "グロース",
-   "description": "ルクレは、現場のデジタル化を入口に、データを蓄積・活用するAI SaaS企業です。デバイスとクラウドを組み合わせた「記録DXプラットフォーム」でフィジカル産業のDXを支援します。"
   }
  ]
 }
