@@ -1,16 +1,6 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "upcoming": [
-  {
-   "listing_date": "2026-12-15",
-   "approval_date": "2026-11-12",
-   "name": "スマートニュース（株）",
-   "code": "676A",
-   "homepage": "https://about.smartnews.com/ja/",
-   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kshc-att/12SmartNews-Outlinet.pdf",
-   "market": "グロース",
-   "description": "スマートニュース株式会社のコーポレートサイトです。「世界中の良質な情報を必要な人に送り届ける」というミッションをはじめ、運営するプロダクト・SmartNewsや、公共の利益のための取り組み、企業情報についてご紹介します。"
-  },
   {
    "listing_date": "2026-12-17",
    "approval_date": "2026-11-12",
@@ -49,7 +39,7 @@
    "homepage": "https://growth-verse.ai/",
    "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002pyv2-att/12GROWTHVERSE-Outline.pdf",
    "market": "グロース",
-   "description": ""
+   "description": "GROWTH VERSE（グロースヴァース）は「BUILDING AI to maximize Business Growth」をミッションに掲げ、マーケティング AI Agent「AIMSTAR(エイムスター)」などを提供する統合AIプラットフォームカンパニーです。"
   },
   {
    "listing_date": "2026-12-22",
@@ -63,6 +53,16 @@
   }
  ],
  "recent": [
+  {
+   "listing_date": "2026-12-15",
+   "approval_date": "2026-11-12",
+   "name": "スマートニュース（株）",
+   "code": "676A",
+   "homepage": "https://about.smartnews.com/ja/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002kshc-att/12SmartNews-Outlinet.pdf",
+   "market": "グロース",
+   "description": "スマートニュース株式会社のコーポレートサイトです。「世界中の良質な情報を必要な人に送り届ける」というミッションをはじめ、運営するプロダクト・SmartNewsや、公共の利益のための取り組み、企業情報についてご紹介します。"
+  },
   {
    "listing_date": "2026-12-11",
    "approval_date": "2026-11-10",
@@ -121,7 +121,7 @@
    "homepage": "https://www.hijojo-partners.com/",
    "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002hi8x-att/11HiJoJoPartners-Outline.pdf",
    "market": "グロース",
-   "description": ""
+   "description": "ユニコーン企業に投資するファンドのオンライン販売｜国内外のスタートアップ企業に投資するファンドの対面販売｜スタートアップ投資のデューデリジェンス支援"
   },
   {
    "listing_date": "2026-11-10",
