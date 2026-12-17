@@ -1,16 +1,6 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "upcoming": [
-  {
-   "listing_date": "2026-12-17",
-   "approval_date": "2026-11-12",
-   "name": "（株）FOLIOホールディングス",
-   "code": "677A",
-   "homepage": "https://folio-hd.com/",
-   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002ksny-att/12FOLIOHoldings-Outline.pdf",
-   "market": "グロース",
-   "description": "株式会社FOLIOホールディングスの公式サイトです。株式会社FOLIO、AlpacaTech株式会社を擁する持株会社として、グループシナジーのもと革新的な金融ソリューションを提供します。"
-  },
   {
    "listing_date": "2026-12-18",
    "approval_date": "2026-11-16",
@@ -53,6 +43,16 @@
   }
  ],
  "recent": [
+  {
+   "listing_date": "2026-12-17",
+   "approval_date": "2026-11-12",
+   "name": "（株）FOLIOホールディングス",
+   "code": "677A",
+   "homepage": "https://folio-hd.com/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002ksny-att/12FOLIOHoldings-Outline.pdf",
+   "market": "グロース",
+   "description": "株式会社FOLIOホールディングスの公式サイトです。株式会社FOLIO、AlpacaTech株式会社を擁する持株会社として、グループシナジーのもと革新的な金融ソリューションを提供します。"
+  },
   {
    "listing_date": "2026-12-15",
    "approval_date": "2026-11-12",
