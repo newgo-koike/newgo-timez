@@ -14,7 +14,7 @@
    "deadline": "2026-12-16",
    "requirement": "",
    "first_seen": "2026-12-10",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-reha.pref.nagano.lg.jp/info/5816",
@@ -30,7 +30,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-10",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/tokubetsu-shien/tokubetsushien/nyusatsu/ippan.html",
@@ -46,7 +46,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/15554.html",
@@ -62,7 +62,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/219942.html",
@@ -94,7 +94,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenko-choju/2026_daigakupropo.html",
@@ -110,7 +110,7 @@
    "deadline": "2026-11-25",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-reha.pref.nagano.lg.jp/info/5743",
@@ -142,7 +142,7 @@
    "deadline": "2026-11-27",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/minkatsu/bosyu/251118.html",
@@ -158,7 +158,7 @@
    "deadline": "2026-11-27",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/198218.html",
@@ -174,7 +174,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/josho/josho-shokan/sweets_spots.html",
@@ -190,7 +190,7 @@
    "deadline": "2026-11-20",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/215571.html",
@@ -206,7 +206,7 @@
    "deadline": "2026-11-06",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/hattatu/hannisapomane.html",
@@ -222,7 +222,7 @@
    "deadline": "2026-11-16",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/66667.html",
@@ -238,7 +238,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/216308.html",
@@ -254,7 +254,7 @@
    "deadline": "2026-11-13",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/mono/2026aircraftsystems.html",
@@ -270,7 +270,7 @@
    "deadline": "2026-11-04",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/r8dentoukougei.html",
@@ -286,7 +286,7 @@
    "deadline": "2026-11-02",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/67733.html",
@@ -302,7 +302,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/tokei/documents/r8ebpmkensyu.html",
@@ -318,7 +318,7 @@
    "deadline": "2026-11-06",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/eizousakuhinkatsuyou2026.html",
@@ -334,7 +334,7 @@
    "deadline": "2026-11-05",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kitachi/kitachi-kikaku/cycle/kokoku.html",
@@ -350,7 +350,7 @@
    "deadline": "2026-11-04",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/chutoshien.html",
@@ -366,7 +366,7 @@
    "deadline": "2026-10-26",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinken-danjo/261019_press.html",
@@ -382,7 +382,7 @@
    "deadline": "2026-10-26",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/seibun/tabunka/rikaisokushin.html",
@@ -398,7 +398,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/matsuchi/matsuchi-shokan/shokonorin/kanko/proposal2026.html",
@@ -414,7 +414,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/hoiku/2025kosodatesieninkenshu.html",
@@ -430,7 +430,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/physicalai_2026proposal.html",
@@ -446,7 +446,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kikaku/jikikeikaku_ikenboshu.html",
@@ -462,7 +462,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/30593.html",
@@ -478,7 +478,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/15833.html",
@@ -494,7 +494,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/35191.html",
@@ -510,7 +510,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kotsu/r8gtfssupport_proposal.html",
@@ -526,7 +526,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenko-choju/2026_senmonpropo.html",
@@ -542,7 +542,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/sangyo/shokogyo/sogyo/soba_r8junbi.html",
@@ -558,7 +558,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kensetsu/kensei/soshiki/soshiki/kencho/kensetsu/documents/r8gd.html",
@@ -574,7 +574,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shokusei/seikatsu/260914proposal.html",
@@ -590,7 +590,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shichoson/hoseishitsumu-manual.html",
@@ -606,7 +606,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/r8kouikihokaku.html",
@@ -622,7 +622,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/toshikei/engeihakuproposal2.html",
@@ -638,7 +638,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/r8syutoken.html",
@@ -654,7 +654,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/mono/r8yubopj.html",
@@ -670,7 +670,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyoiku02/goannai/soshiki/next-dx-giga2",
@@ -686,7 +686,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.nagano-c.ed.jp/yoshida/",
@@ -702,7 +702,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/proposal/yanesolar-jigyousyocontents.html",
@@ -718,7 +718,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenko-choju/2026kenzoupropo01.html",
@@ -734,7 +734,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/kankoshin/inboundmana-douga.html",
@@ -750,7 +750,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/traditionalcrafts-promotion-r8.html",
@@ -766,7 +766,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-c.ed.jp/suzaka/custom24.html",
@@ -782,7 +782,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/r8gibier.html",
@@ -798,7 +798,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/65648.html",
@@ -814,7 +814,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/205298.html",
@@ -830,7 +830,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/08hunter.html",
@@ -846,7 +846,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kotsu/happyou/20260724.html",
@@ -862,7 +862,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/toshikei/engeihakuproposal.html",
@@ -878,7 +878,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/205411.html",
@@ -894,7 +894,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/65569.html",
@@ -910,7 +910,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp//bosai/kurashi/shobo/bosai/r8jakubukoumokuseisa.html",
@@ -926,7 +926,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-c.ed.jp/yayoi/inasinkoujyunbikankei.html",
@@ -942,7 +942,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenshihensan/kickoffevent-proposal.html",
@@ -958,7 +958,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zaikatsu/puropo/puropo.html",
@@ -974,7 +974,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/noson/nosonshinko/r8_yuchi.html",
@@ -990,7 +990,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/198318.html",
@@ -1006,7 +1006,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/gijukan/kikakuplatformproposal.html",
@@ -1022,7 +1022,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/208709.html",
@@ -1038,7 +1038,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kurashi-shohi/puropo2.html",
@@ -1054,7 +1054,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/202092.html",
@@ -1070,7 +1070,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/r8okuchihokaku.html",
@@ -1086,7 +1086,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/fukushidai/kokoku/hpkokoku.html",
@@ -1102,7 +1102,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/enchiku/r8shizaikoutoukinkyuushienn.html",
@@ -1118,7 +1118,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/rakuen-shinsyu8.html",
@@ -1134,7 +1134,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinjii/kensei/soshiki/documents/20260713proposal.html",
@@ -1150,7 +1150,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/r8soba.html",
@@ -1166,7 +1166,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/r8riyoutyousaitaku.html",
@@ -1182,7 +1182,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenchiku/zeh/zehseminar_bosyu.html",
@@ -1198,7 +1198,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/206362.html",
@@ -1214,7 +1214,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/08mokusitubaiomasu.html",
@@ -1230,7 +1230,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/198399.html",
@@ -1246,7 +1246,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/nogi/yuki/academyitaku.html",
@@ -1262,7 +1262,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/koho/kensei/koho/homepage/uxkaizen.html",
@@ -1278,7 +1278,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-c.ed.jp/tagawahs/20260622koukai.html",
@@ -1294,7 +1294,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-c.ed.jp/matuko/1000hp_koukoku.html",
@@ -1310,7 +1310,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kaigo-shien/kenko/fukushi/kaigo/jinzaikakuho/kobo2025.html",
@@ -1326,7 +1326,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0617propo.html",
@@ -1342,7 +1342,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/dc/proposal.html",
@@ -1358,7 +1358,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/r8photocontest.html",
@@ -1374,7 +1374,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mono/densan/2026sanchiryugaku.html",
@@ -1390,7 +1390,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoki/universal/r8seminar.html",
@@ -1406,7 +1406,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/200606.html",
@@ -1422,7 +1422,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/proposal/r8kenminkoudousokushin.html",
@@ -1438,7 +1438,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenko-fukushi/youhairyosha/youhairyoshamanyuarukaitei.html",
@@ -1454,7 +1454,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shizenhogo/event/seibutsutayousei.html",
@@ -1470,7 +1470,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/204652.html",
@@ -1486,7 +1486,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/204654.html",
@@ -1502,7 +1502,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mono/densan/2026kasegutikara.html",
@@ -1518,7 +1518,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/hokenko/puropo202601.html",
@@ -1534,7 +1534,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shichoson/my8.html",
@@ -1550,7 +1550,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/r8shin_brand.html",
@@ -1566,7 +1566,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/mono/2026spacechallenge.html",
@@ -1582,7 +1582,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/proposal/kurashifuto_chiikiokoshi.html",
@@ -1598,7 +1598,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/08shinnsyuunokikyoukyuutaiseiseibi.html",
@@ -1614,7 +1614,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/nogi/choju/r8kensyu_itaku_koukoku.html",
@@ -1630,7 +1630,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/senkan/chiji2026/r8koukoku.html",
@@ -1646,7 +1646,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/bunkashinko/bunka/minzokugeinou.html",
@@ -1662,7 +1662,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sakuchi/nosei-aec/kannai/kakuka/noseka.html",
@@ -1678,7 +1678,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/203498.html",
@@ -1694,7 +1694,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/koho/kensei/koho/homepage/r08chatbotkokoku.html",
@@ -1710,7 +1710,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kotsu/r8idounoansinkakuho.html",
@@ -1726,7 +1726,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/203238.html",
@@ -1742,7 +1742,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/suwachi/suwachi-kikaku/vision/proposal08.html",
@@ -1758,7 +1758,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/noson/nosonshinko/r8hojinka_shien.html",
@@ -1774,7 +1774,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/koho/koho/naganoken/r8henshu.html",
@@ -1790,7 +1790,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kasen/r8proporyuiki.html",
@@ -1806,7 +1806,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/akamatutouhannrokakudai08.html",
@@ -1822,7 +1822,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0501propo.html",
@@ -1838,7 +1838,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/go_nagano_proposal_1.html",
@@ -1854,7 +1854,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sakuchi/sakuchi-rimmu/kannai/kakuka/rinmuka/syuryoikusei.html",
@@ -1870,7 +1870,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/marketing/yusyutu/yusyutsukakudai_budo_r8.html",
@@ -1886,7 +1886,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/marketing/yusyutu/yusyutsu_usa_kome_r8.html",
@@ -1902,7 +1902,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/dxh_2026proposal.html",
@@ -1918,7 +1918,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kurashi-shohi/kurashi/bouhan/puropo.html",
@@ -1934,7 +1934,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/201882.html",
@@ -1950,7 +1950,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/shougai_p.html",
@@ -1966,7 +1966,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/nochi/proposal/kataribe2.html",
@@ -1982,7 +1982,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/happyou/260422press.html",
@@ -1998,7 +1998,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/matching_proposal.html",
@@ -2014,7 +2014,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/hoiku/hoikupr.html",
@@ -2030,7 +2030,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/haikibut/happyou/080417puropo.html",
@@ -2046,7 +2046,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0415propo.html",
@@ -2062,7 +2062,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kaigo-shien/plan/10plan/sakuseishien.html",
@@ -2078,7 +2078,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pit-nagano.ac.jp/?post_type=press&amp;p=6122&amp;preview=true",
@@ -2094,7 +2094,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/198005.html",
@@ -2110,7 +2110,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/196877.html",
@@ -2126,7 +2126,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/200828.html",
@@ -2142,7 +2142,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/200907.html",
@@ -2158,7 +2158,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/iryo/r8byouinkinousaihen.html",
@@ -2174,7 +2174,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kokusaikanko/honkon.html",
@@ -2190,7 +2190,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp//shogai-shien/kenko/shogai/shogai/joho/jigyosha/kenshu.html",
@@ -2206,7 +2206,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kaigo-shien/jinzai/kobo20250417.html",
@@ -2222,7 +2222,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/nagachi/nagachi-shokan/kannai/renrakusaki/shokokanko/r8propo.html",
@@ -2238,7 +2238,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/michikanri/propo/0409puropo.html",
@@ -2254,7 +2254,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/hoiku/management.html",
@@ -2270,7 +2270,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/hokenko/hoken/hukuri/2026_kstresscheck.html",
@@ -2286,7 +2286,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/koho/line/r8proporsal.html",
@@ -2302,7 +2302,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0403propo.html",
@@ -2318,7 +2318,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sakuchi/sakuchi-shokan/propo2026.html",
@@ -2334,7 +2334,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinji/kobo/20260401_career-kenshu.html",
@@ -2350,7 +2350,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/198371.html",
@@ -2366,7 +2366,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.matsumoto.nagano.jp/site/nyusatsu-keiyaku/198596.html",
@@ -2382,7 +2382,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/11401.html",
@@ -2398,7 +2398,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/hokenko/hoken/taiiku/tairyoku.html",
@@ -2414,7 +2414,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/gyoseitaisei.html",
@@ -2430,7 +2430,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sports-ka/r8parawavenagano-propo.html",
@@ -2446,7 +2446,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/2026kousoupr_proposal.html",
@@ -2462,7 +2462,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/proposal/kurashifuto_coordination.html",
@@ -2478,7 +2478,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/koubo/ritti2026.html",
@@ -2494,7 +2494,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sansei/sangyo/hydrogen_r8itaku.html",
@@ -2510,7 +2510,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/proposal/proposal_zeb.html",
@@ -2526,7 +2526,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/2026akiyarikatsuyou.html",
@@ -2542,7 +2542,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/62047.html",
@@ -2558,7 +2558,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/koko/2026kensa.html",
@@ -2574,7 +2574,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinji/kobo/20260313_r8bpr-kenshu.html",
@@ -2590,7 +2590,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jutaku/akiya/proposal2025.html",
@@ -2606,7 +2606,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenchiku/kenkozeroene/gyoumu/bosyu2.html",
@@ -2622,7 +2622,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/bosai/kurashi/shobo/bosai/r8keihatu.html",
@@ -2638,7 +2638,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenchiku/kenkozeroene/taishinjouhouhassin/bosyu.html",
@@ -2654,7 +2654,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shokuin/kousei/2026_sutoresu.html",
@@ -2670,7 +2670,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/chiikidukurinw.html",
@@ -2686,7 +2686,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/08woodmottotunagu.html",
@@ -2702,7 +2702,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoki/r8seminar_proposal.html",
@@ -2718,7 +2718,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/bunkashinko/art/manabi.html",
@@ -2734,7 +2734,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r8_joseicareer.html",
@@ -2750,7 +2750,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ken-manabi/koutou/manabou8.html",
@@ -2766,7 +2766,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r8_reskilling.html",
@@ -2782,7 +2782,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r8_seisanseikoujou.html",
@@ -2798,7 +2798,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zeimu/r08jikizeimuconsulting.html",
@@ -2814,7 +2814,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/iryo/r8tyousabunseki.html",
@@ -2830,7 +2830,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/arukuma/r8arukumacompany.html",
@@ -2846,7 +2846,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/2026kurashukoukoku.html",
@@ -2862,7 +2862,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/r08scout_shinsa.html",
@@ -2878,7 +2878,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/r08ouenjyoseikin_shinsa.html",
@@ -2894,7 +2894,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/2026story.html",
@@ -2910,7 +2910,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenchiku/juseikatsu/r8proposal.html",
@@ -2926,7 +2926,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/2026koukeisya.html",
@@ -2942,7 +2942,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenko-fukushi/energycost/itaku/r8.html",
@@ -2958,7 +2958,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/ithr_2026proposal.html",
@@ -2974,7 +2974,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyoiku02/goannai/soshiki/dx-giga.html",
@@ -2990,7 +2990,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/koko/althaken.html",
@@ -3006,7 +3006,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kaigo-shien/jinzai/20250221bosyu.html",
@@ -3022,7 +3022,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/r8ginzanagano.html",
@@ -3038,7 +3038,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/kodomofukushi/soudanline.html",
@@ -3054,7 +3054,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/dv/dv.html",
@@ -3070,7 +3070,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/shinshu_working_holiday8.html",
@@ -3086,7 +3086,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/advisory8.html",
@@ -3102,7 +3102,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/furusao_shushoku8.html",
@@ -3118,7 +3118,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/puropo-zaru/documents/2525plan.html",
@@ -3134,7 +3134,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kikaku/keikakubunseki_proposal.html",
@@ -3150,7 +3150,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp//eigyo/global-promotion-r8.html",
@@ -3166,7 +3166,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/sangyo/rodo/ryoritsushien/08erabareru-puropo.html",
@@ -3182,7 +3182,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r8_syoraisedai.html",
@@ -3198,7 +3198,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/220210career.html",
@@ -3214,7 +3214,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/sangyo/rodo/ryoritsushien/r8kasuhara-puropo.html",
@@ -3230,7 +3230,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp//jinji/kobo/20260224_r8gaibu.html",
@@ -3246,7 +3246,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/r8center-proposal.html",
@@ -3262,7 +3262,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/r8tinagekankyou.html",
@@ -3278,7 +3278,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/rodokoyo/r8shogakukin.html",
@@ -3294,7 +3294,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/sangyo/rodo/ryoritsushien/r8ikukyu.html",
@@ -3310,7 +3310,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/hoiku/miryoku.html",
@@ -3326,7 +3326,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/2026ijucounsel.html",
@@ -3342,7 +3342,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/dx-promo/2010kobo.html",
@@ -3358,7 +3358,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kaigo-shien/jinzai/ninchisyokaigokensyu.html",
@@ -3374,7 +3374,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/2026resorttelework_proposal.html",
@@ -3390,7 +3390,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shogai-shien/noufuku-r8nagano.html",
@@ -3406,7 +3406,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinji/kobo/20260219_r8bpr.html",
@@ -3422,7 +3422,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/happyou/20260218press-2.html",
@@ -3438,7 +3438,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sansei/0219buyshinshu.html",
@@ -3454,7 +3454,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/shorttime_proposal.html",
@@ -3470,7 +3470,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/poc/shinshusandbox08.html",
@@ -3486,7 +3486,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoki/dxhozyo_proposal.html",
@@ -3502,7 +3502,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/sangyo/rodo/ryoritsushien/r8josei.html",
@@ -3518,7 +3518,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoki/maas_r8proposal.html",
@@ -3534,7 +3534,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shogai-shien/noufuku/r8noufuku-koubo.html",
@@ -3550,7 +3550,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/proposal/sho-enewebsite.html",
@@ -3566,7 +3566,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/gyoumubansou.html",
@@ -3582,7 +3582,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/sangyo/shokogyo/sogyo/sssboshu.html",
@@ -3598,7 +3598,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/sai-ene/so-ra-prproporzal.html",
@@ -3614,7 +3614,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/chiiki-fukushi/ziritsushien/r8proposal.html",
@@ -3630,7 +3630,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinji/kobo/20260217_almni.html",
@@ -3646,7 +3646,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/sangyo/shokogyo/sogyo/toushi.html",
@@ -3662,7 +3662,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/sangyo/shokogyo/sogyo/sssw.html",
@@ -3678,7 +3678,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/happyou/20260216press_2.html",
@@ -3694,7 +3694,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/kikaku/26youthcenter.html",
@@ -3710,7 +3710,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r8_jodigi.html",
@@ -3726,7 +3726,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/kaigo-shien/itaku20260105.html",
@@ -3742,7 +3742,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/marketing/kensanmai_syokuniku_r8.html",
@@ -3758,7 +3758,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ringyo/hattyu/20260213.html",
@@ -3774,7 +3774,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/scholarship/20260212.html",
@@ -3790,7 +3790,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/marketing/komesyoudankai_r8.html",
@@ -3806,7 +3806,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/msiteproposal.html",
@@ -3822,7 +3822,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zeimu/080210jidousyakouhou.html",
@@ -3838,7 +3838,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/kikaku/26lifestyle.html",
@@ -3854,7 +3854,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shogai-shien/kenko/shogai/shuurou/shuuroushien/20170306.html",
@@ -3870,7 +3870,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ken-manabi/koutou/shinshuurikei.html",
@@ -3886,7 +3886,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/sai-ene/so-ra-hukyusasshipropo.html",
@@ -3902,7 +3902,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp//jisedai/freeschool/2026koryu.html",
@@ -3918,7 +3918,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/jisedai/hattatu/suwasapomane.html",
@@ -3934,7 +3934,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/jisedai/hattatu/kamiinasapomane.html",
@@ -3950,7 +3950,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/konnan/toushinkowaka.html",
@@ -3966,7 +3966,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinji/kobo/20260206_leader-kenshu.html",
@@ -3982,7 +3982,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kaikei/cashless.html",
@@ -3998,7 +3998,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenko-fukushi/r8kakakukoutouitaku.html",
@@ -4014,7 +4014,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/enecos2026.html",
@@ -4030,7 +4030,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/kyoiku/kokoro/goannai/soshiki/r8_linesodan.html",
@@ -4046,7 +4046,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shippei-kansen/kenko/kenko/kansensho/kojinbogogubichiku.html",
@@ -4062,7 +4062,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0127propoaus.html",
@@ -4078,7 +4078,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0126propousa.html",
@@ -4094,7 +4094,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shogai-shien/kenko/shogai/shogai/fukushi-shuro.html",
@@ -4110,7 +4110,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/sangyo/rodo/ryoritsushien/kasuhara-puropo.html",
@@ -4126,7 +4126,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/dc_proposal3_2.html",
@@ -4142,7 +4142,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/2026taikenwari.html",
@@ -4158,7 +4158,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/toshikei/kinenibentoproposal.html",
@@ -4174,7 +4174,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/081015kuma.html",
@@ -4190,7 +4190,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/syogai/r8syogaiminkatsu.html",
@@ -4206,7 +4206,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/07kumakoho.html",
@@ -4222,7 +4222,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/07kumakinkyu.html",
@@ -4238,7 +4238,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/58631.html",
@@ -4254,7 +4254,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-shohi.net/",
@@ -4270,7 +4270,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shizenhogo/event/ontakequasinationalpark.html",
@@ -4286,7 +4286,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/proposal/kurashifutoconference2026.html",
@@ -4302,7 +4302,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoki/syukuhakuzei/2511_koho-digital.html",
@@ -4318,7 +4318,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/matsuchi/matsuchi-shokan/shokonorin/kanko/proposal.html",
@@ -4334,7 +4334,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/puropo-zaru/r7_toco-ton_douga.html",
@@ -4350,7 +4350,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-c.ed.jp/sakakihs",
@@ -4366,7 +4366,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/hitorioya/boshikahushikin/2025proposal.html",
@@ -4382,7 +4382,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/gijukan/kikakuiventproposal.html",
@@ -4398,7 +4398,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kurashi-shohi/kurashi/nagano-ethical/r711ethical.html",
@@ -4414,7 +4414,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/gimukyo/071028.html",
@@ -4430,7 +4430,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/noson/20251031proposal.html",
@@ -4446,7 +4446,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/riyoutyousaitaku.html",
@@ -4462,7 +4462,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/koho/koho/naganoken/r7henshu-2.html",
@@ -4478,7 +4478,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zaisei/kensei/soshiki/zaisei/yosansys_proposal.html",
@@ -4494,7 +4494,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shokusei/seikatsu/251010proposal.html",
@@ -4510,7 +4510,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/sangyo/shokogyo/sogyo/suecosystem.html",
@@ -4526,7 +4526,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/akamatutouhannrokakudai.html",
@@ -4542,7 +4542,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/josho/josho-shokan/2025sightseeing_fermentation.html",
@@ -4558,7 +4558,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/070827kouikihokaku.html",
@@ -4574,7 +4574,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.nagano-c.ed.jp/naganohs/information/other.html",
@@ -4590,7 +4590,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0808propo.html",
@@ -4606,7 +4606,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/shin_brand.html",
@@ -4622,7 +4622,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kurashi-shohi/kurashi/bouhan/bouhan.html",
@@ -4638,7 +4638,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mono/densan/school.html",
@@ -4654,7 +4654,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kurashi-shohi/kurashi/nagano-ethical/r7ethical.html",
@@ -4670,7 +4670,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/070722okuchihokaku",
@@ -4686,7 +4686,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/070715saru.html",
@@ -4702,7 +4702,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp//kokusai-kouryu/r7brochure_proposal.html",
@@ -4718,7 +4718,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/seibun/naganoken150th/150th_junbi_proposal.html",
@@ -4734,7 +4734,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/nochi/sangyo/nogyo/kiban/gis/gis.html",
@@ -4750,7 +4750,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0707propo.html",
@@ -4766,7 +4766,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/noson/proposal0707.html",
@@ -4782,7 +4782,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shokusei/seikatsu/250700proposal.html",
@@ -4798,7 +4798,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sakuchi/sakuchi-rimmu/kannai/kakuka/rinmuka/syuryotaiken.html",
@@ -4814,7 +4814,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/enchiku/documents/250701proposal_kaki.html",
@@ -4830,7 +4830,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/noson/proposal0701.html",
@@ -4846,7 +4846,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/mono/r7yubopj.html",
@@ -4862,7 +4862,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/07woodmottotunagu.html",
@@ -4878,7 +4878,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mokuzai/07mokusitubaiomasu.html",
@@ -4894,7 +4894,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shimochi/shimochi-kankyo/zerokaabon.html",
@@ -4910,7 +4910,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/shinrin/sangyo/ringyo/choju/070625hunter.html",
@@ -4926,7 +4926,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenko-choju/2025_8020propo.html",
@@ -4942,7 +4942,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/nogi/choju/r7kensyu_itaku_koukoku.html",
@@ -4958,7 +4958,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/noson/mba_proposal.html",
@@ -4974,7 +4974,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shogai-shien/noufuku/noufuku-koubo.html",
@@ -4990,7 +4990,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/forum.html",
@@ -5006,7 +5006,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/seibun/naganoken150th/150th_logo_proposal.html",
@@ -5022,7 +5022,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/gimu/happyou/250616bukatsujinzai.html",
@@ -5038,7 +5038,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/hokenko/hoken/taiiku/localclubtrial.html",
@@ -5054,7 +5054,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/global-promotion-r7.html",
@@ -5070,7 +5070,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/haikibut/happyou/070613puropo.html",
@@ -5086,7 +5086,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/enchiku/documents/250613proposal_boeki.html",
@@ -5102,7 +5102,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/koubo/250610.html",
@@ -5118,7 +5118,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kenchiku/zeh/r7itaku.html",
@@ -5134,7 +5134,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shobo/r7shobodanproposal.html",
@@ -5150,7 +5150,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/happyou/20250604press.html",
@@ -5166,7 +5166,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sakuchi/sakuchi-shokan/rokumon2025.html",
@@ -5182,7 +5182,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sansei/sangyo/kaigaitenkaishien.html",
@@ -5198,7 +5198,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/0530nichiiki_chosa.html",
@@ -5214,7 +5214,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shichoson/my7.html",
@@ -5230,7 +5230,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kaigo-shien/jittaichousa/r7chousa_proposal.html",
@@ -5246,7 +5246,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/koho/koho/naganoken/r7henshu-1.html",
@@ -5262,7 +5262,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyoiku02/goannai/soshiki/dx-nw.html",
@@ -5278,7 +5278,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/suwachi/suwachi-kikaku/vision/proposal2.html",
@@ -5294,7 +5294,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/minkatsu/bosyu/250516.html",
@@ -5310,7 +5310,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp///shippei-kansen/happyou/070516.html",
@@ -5326,7 +5326,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kaigo-shien/service/houmonkaigokobo20250421.html",
@@ -5342,7 +5342,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/suwachi/suwachi-kikaku/vision/proposal1.html",
@@ -5358,7 +5358,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ken-manabi/koutou/manabou.html",
@@ -5374,7 +5374,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/senkan/san2025/puropo.html",
@@ -5390,7 +5390,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/youngcarer/youngcarerchousa01.html",
@@ -5406,7 +5406,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/kikaku/cheerful-nagano25kyouka.html",
@@ -5422,7 +5422,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/noson/proposal0501.html",
@@ -5438,7 +5438,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ringyo/smartringyo.html",
@@ -5454,7 +5454,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/iryo/r7byouinkinousaihen.html",
@@ -5470,7 +5470,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/2025banpaku/shutten_proposal.html",
@@ -5486,7 +5486,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/marketing/yusyutu/yusyutsukakudai_budo_r7.html",
@@ -5502,7 +5502,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/marketing/yusyutu/yusyutsu_usa_kome_r7.html",
@@ -5518,7 +5518,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/marketing/yusyutu/yusyutsu_taiwan_kome_r7.html",
@@ -5534,7 +5534,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ringyo/sangyo/250422.html",
@@ -5550,7 +5550,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/2025story.html",
@@ -5566,7 +5566,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/marketing/douga_uta_puromo.html",
@@ -5582,7 +5582,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/iryo/r7kakarikata_proposal.html",
@@ -5598,7 +5598,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/hokenko/hoken/hukuri/2025_kstresscheck.html",
@@ -5614,7 +5614,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sansei/sangyo/hydrogen_itaku.html",
@@ -5630,7 +5630,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/kodomomonitor/r7koukoku.html",
@@ -5646,7 +5646,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/freeschool/hogosyasien.html",
@@ -5662,7 +5662,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kasen/r7proporyuiki.html",
@@ -5678,7 +5678,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/dx-infra/tokei/kobo.html",
@@ -5694,7 +5694,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shokuin/kousei/2025_sutoresu.html",
@@ -5710,7 +5710,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/koho/line/r7proporsal.html",
@@ -5726,7 +5726,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kitachi/kitachi-kikaku/koutsu/2025oitolinepropo.html",
@@ -5742,7 +5742,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinji/kobo/20250401_kenshu.html",
@@ -5758,7 +5758,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/koubo/250328.html",
@@ -5774,7 +5774,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shogai-shien/kenko/shogai/shogai/joho/jigyosha/kenshu.html",
@@ -5790,7 +5790,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/uijshinsa.html",
@@ -5806,7 +5806,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/nagachi/nagachi-shokan/kannai/renrakusaki/shokokanko/r7propo.html",
@@ -5822,7 +5822,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sports-ka/r7parawave-propo.html",
@@ -5838,7 +5838,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/sai-ene/solarsharingpropo.html",
@@ -5854,7 +5854,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/2025akiya.html",
@@ -5870,7 +5870,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/shinshu_working_holiday7.html",
@@ -5886,7 +5886,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/bosai/kurashi/shobo/bosai/r7keihatu.html",
@@ -5902,7 +5902,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/koko/websyutsugan.html",
@@ -5918,7 +5918,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/furusao_shushoku7.html",
@@ -5934,7 +5934,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r7_seisanseikoujou.html",
@@ -5950,7 +5950,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r7_reskilling.html",
@@ -5966,7 +5966,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/arukuma/r7arukumacompany.html",
@@ -5982,7 +5982,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shogai-shien/puropo0307.html",
@@ -5998,7 +5998,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r7_syoraisedai.html",
@@ -6014,7 +6014,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shinko/iju/promotionmtg.html",
@@ -6030,7 +6030,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/ginzanaganor7promotion.html",
@@ -6046,7 +6046,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/sho-ene/sll_seido_hyouka.html",
@@ -6062,7 +6062,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoki/dx_r7proposal.html",
@@ -6078,7 +6078,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/sai-ene/chichunetsupropo.html",
@@ -6094,7 +6094,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/mono/2025jizake_brand.html",
@@ -6110,7 +6110,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zerocarbon/sai-ene/yane/r7propo.html",
@@ -6126,7 +6126,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/0702syougakukin.html",
@@ -6142,7 +6142,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoki/maas_r7proposal.html",
@@ -6158,7 +6158,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/marketing/tabeteouengyuuniku.html",
@@ -6174,7 +6174,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/chiiki-fukushi/ziritsushien/r7proposal.html",
@@ -6190,7 +6190,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/rodo/koyou/internshipfair.html",
@@ -6206,7 +6206,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/ouentyousa_proposal.html",
@@ -6222,7 +6222,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/2025resorttelework_proposal.html",
@@ -6238,7 +6238,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/keieishien/sangyo/shokogyo/sogyo/kyoten.html",
@@ -6254,7 +6254,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/uedaho/fukushi/2025ryoiku.html",
@@ -6270,7 +6270,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/shogai-shien/noufuku-nagano.html",
@@ -6286,7 +6286,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/sangyo/rodo/ryoritsushien/r7ikukyuu.html",
@@ -6302,7 +6302,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/center-proposal.html",
@@ -6318,7 +6318,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/uijproposal.html",
@@ -6334,7 +6334,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/happyou/20250214-1.html",
@@ -6350,7 +6350,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ringyo/hattyu/20250214.html",
@@ -6366,7 +6366,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/inaho/ryoikushienjigyo.html",
@@ -6382,7 +6382,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/nagaho/index.html",
@@ -6398,7 +6398,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/matsuho/syougaiziproposal.html",
@@ -6414,7 +6414,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rodokoyo/gyoumukaizen_proposal.html",
@@ -6430,7 +6430,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ringyo/hattyu/20250213.html",
@@ -6446,7 +6446,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/hokuho/joho/syougai6.html",
@@ -6462,7 +6462,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/omachiho/fukushi/taihokuryouiku.html",
@@ -6478,7 +6478,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/iidaho/gyomu/ryouiku.html",
@@ -6494,7 +6494,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/sakuho/gyomu/fukushi/ryoiku7a.html",
@@ -6510,7 +6510,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/kikaku/25lifestyle.html",
@@ -6526,7 +6526,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinji/kobo/20250212_r7bpr.html",
@@ -6542,7 +6542,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/r7_jodezi.html",
@@ -6558,7 +6558,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/otameshi/proposal2025.html",
@@ -6574,7 +6574,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ritti-it/ithr_2025proposal.html",
@@ -6590,7 +6590,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/konnan/chushinkowaka.html",
@@ -6606,7 +6606,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/konnan/hokushinkowaka.html",
@@ -6622,7 +6622,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/zeimu/070210jidousyakouhou.html",
@@ -6638,7 +6638,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/michikanri/kensei/soshiki/soshiki/kencho/dorokanri/index.html",
@@ -6654,7 +6654,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinji/kobo/20250210_kenshu.html",
@@ -6670,7 +6670,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/happyou/070207-1.html",
@@ -6686,7 +6686,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/hattatu/20250206tohokutayo.html",
@@ -6702,7 +6702,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jisedai/hattatu/20250206tyunantayo.html",
@@ -6718,7 +6718,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/eigyo/0130propo.html",
@@ -6734,7 +6734,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "http://www.pref.nagano.lg.jp/kyoiku/kokoro/goannai/soshiki/r7_linesodan.html",
@@ -6750,7 +6750,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/jinzai/sangyo/kaihatsu/itaku/syogai/r7syogaiminkatsu.html",
@@ -6766,7 +6766,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/fieldkobo.html",
@@ -6782,7 +6782,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/48920.html",
@@ -6798,7 +6798,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/ringyo/hattyu/20241129.html",
@@ -6814,7 +6814,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kodomo-katei/hoiku/2024kosodatesieninkenshu.html",
@@ -6830,7 +6830,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/rinsei/koho/r6proposal.html",
@@ -6846,7 +6846,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kankoshin/2024taiwan_proposal.html",
@@ -6862,7 +6862,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.pref.nagano.lg.jp/kyoiku/gimukyo/goannai/soshiki/gimukyoiku.html",
@@ -6878,7 +6878,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/40395.html",
@@ -6894,7 +6894,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/43770.html",
@@ -6910,7 +6910,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/46726.html",
@@ -6926,7 +6926,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/53825.html",
@@ -6942,7 +6942,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/2609.html",
@@ -6958,7 +6958,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/2608.html",
@@ -6974,7 +6974,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/2605.html",
@@ -6990,7 +6990,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/2604.html",
@@ -7006,7 +7006,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/2652.html",
@@ -7022,7 +7022,7 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   },
   {
    "id": "https://www.city.shiojiri.lg.jp/site/nyusatsu-keiyaku/23015.html",
@@ -7038,9 +7038,16 @@
    "deadline": "",
    "requirement": "",
    "first_seen": "2026-12-02",
-   "listed": true
+   "listed": false
   }
  ],
- "updated": "2026-12-17",
- "errors": []
+ "updated": "2026-12-21",
+ "errors": [
+  "長野県: <urlopen error [Errno 54] Connection reset by peer>",
+  "松本市: <urlopen error _ssl.c:1112: The handshake operation timed out>",
+  "塩尻市: <urlopen error _ssl.c:1112: The handshake operation timed out>",
+  "塩尻市: <urlopen error _ssl.c:1112: The handshake operation timed out>",
+  "塩尻市: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+  "塩尻市: <urlopen error _ssl.c:1112: The handshake operation timed out>"
+ ]
 }
