@@ -1,6 +1,17 @@
 {
- "date": "2026-12-24",
- "upcoming": [],
+ "date": "2026-12-25",
+ "upcoming": [
+  {
+   "listing_date": "2027-02-03",
+   "approval_date": "2026-12-24",
+   "name": "GMOサイバーセキュリティ byイエラエ（株）",
+   "code": "719A",
+   "homepage": "https://gmo-cybersecurity.com/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003f79-att/02GMOCybersecuritybyIerae-Outline.pdf",
+   "market": "グロース",
+   "description": "脆弱性診断、ペネトレーションテスト、SOCなどのセキュリティ対策なら診断実績1.2万件を超えるセキュリティベンダーのGMOサイバーセキュリティbyイエラエにご相談ください。"
+  }
+ ],
  "recent": [
   {
    "listing_date": "2026-12-22",
