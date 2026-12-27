@@ -1,6 +1,16 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "upcoming": [
+  {
+   "listing_date": "2027-02-02",
+   "approval_date": "2026-12-25",
+   "name": "（株）ダイオーズ",
+   "code": "720A",
+   "homepage": "https://www.daiohs.co.jp/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003jl7-att/02DAIOHS-Outline.pdf",
+   "market": "スタンダード",
+   "description": "創業1969年のDaiohsはオフィスサービスのパイオニア。オフィスコーヒー・ティー・ウォーター、クリーンケア（清掃代行、空気清浄機、エアコン、浄水器）、観葉植物、福利厚生など幅広いサービスで快適なオフィス環境をトータルサポート。"
+  },
   {
    "listing_date": "2027-02-03",
    "approval_date": "2026-12-24",
