@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "upcoming": [
   {
    "listing_date": "2027-02-02",
@@ -212,16 +212,6 @@
    "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt00000261n8-att/11MabGenesis-Outline.pdf",
    "market": "グロース",
    "description": "MabGenesis株式会社は、長年に渡るアカデミアでの抗体研究成果を活用し、ヒト及び動物領域でfirst-in-class、best-in-classの治療用モノクローナル抗体医薬品を提供するstart-upバイオ医薬品企業です。"
-  },
-  {
-   "listing_date": "2026-10-30",
-   "approval_date": "2026-09-28",
-   "name": "トグルホールディングス（株）",
-   "code": "652A",
-   "homepage": "https://toggle.co.jp/",
-   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002621i-att/10toggleholdings-Outline.pdf",
-   "market": "グロース",
-   "description": "トグルホールディングス（toggle holdings）は、「つくる、かえる、かわる」というパーパスのもと、「不動産・建築・金融を、ひとつのデジタル インフラにする」というミッションのもと、まちづくりのための 調整をわずか1日で完遂できる社会を実現していきます。"
   }
  ]
 }
