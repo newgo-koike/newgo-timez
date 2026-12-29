@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "upcoming": [
   {
    "listing_date": "2027-02-02",
@@ -20,6 +20,36 @@
    "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003f79-att/02GMOCybersecuritybyIerae-Outline.pdf",
    "market": "グロース",
    "description": "脆弱性診断、ペネトレーションテスト、SOCなどのセキュリティ対策なら診断実績1.2万件を超えるセキュリティベンダーのGMOサイバーセキュリティbyイエラエにご相談ください。"
+  },
+  {
+   "listing_date": "2027-02-04",
+   "approval_date": "2026-12-28",
+   "name": "（株）キーストーン・パートナース",
+   "code": "722A",
+   "homepage": "https://ksg-p.jp/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003mbl-att/02KeystonePartners-Outline.pdf",
+   "market": "スタンダード",
+   "description": "卓越した経済価値の提供を追求する企業、キーストーン・パートナースのTOPページです"
+  },
+  {
+   "listing_date": "2027-02-05",
+   "approval_date": "2026-12-28",
+   "name": "（株）スリーシェイク",
+   "code": "723A",
+   "homepage": "https://3-shake.com/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003mfe-att/023-shake-Outline.pdf",
+   "market": "グロース",
+   "description": "3-shakeはインフラレイヤーの技術力を武器に、リアルタイムビックデータ処理、アドテクノロジーのプラットフォームサービスを提供しています。"
+  },
+  {
+   "listing_date": "2027-02-09",
+   "approval_date": "2026-12-28",
+   "name": "（株）ヴィタ",
+   "code": "721A",
+   "homepage": "https://www.vyta.co.jp/",
+   "outline_pdf": "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003m7s-att/02VYTA-Outline.pdf",
+   "market": "グロース",
+   "description": "クリニック開業をお考えのドクター、デベロッパー・土地オーナーの方へ│株式会社ヴィタは大阪を中心に京都・兵庫など関西の医療ビル・医療モールの企画開発・運営を行っています。医療ビルの開発・運営会社として開業をご検討のドクターや、ご支援されるデベロッパー・土地オーナーの方へアセットをご紹介いたします。"
   }
  ],
  "recent": [
